@@ -32,6 +32,15 @@ jobs:
 
   e2e:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: >-
+          ${{
+            github.ref == 'refs/heads/main'
+            && fromJSON('["chrome", "firefox"]')
+            || fromJSON('["chrome"]')
+          }}
     permissions:
       contents: read
       actions: write
@@ -50,12 +59,12 @@ jobs:
         with:
           start: npm run http-server
           wait-on: http://localhost:4200
-          command: npm run ci-cypress
+          command: npm run ci-cypress -- --browser ${{ matrix.browser }}
       - name: Upload screenshots
         if: failure()
         uses: actions/upload-artifact@v7
         with:
-          name: cypress-screenshots
+          name: cypress-screenshots-${{ matrix.browser }}
           path: cypress/screenshots
 
   prettier:

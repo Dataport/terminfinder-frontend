@@ -64,7 +64,9 @@ jobs:
 
           echo "has_relevant=$has_relevant" >>"$GITHUB_OUTPUT"
 
-      - uses: cperezabo/setup-git-mkver@v1.2.0
+      - uses: cperezabo/setup-git-mkver@v1
+        with:
+          version: 1.3.0
       - name: Create Release
         if: |
           steps.commit_tagged.outputs.is_latest_tagged == 'false' &&

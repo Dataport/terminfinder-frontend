@@ -50,12 +50,12 @@ export class AppComponent implements OnInit {
     const lang = this.localStorageService.get('language');
     this.logger.debug('LANG: ', lang);
 
-    this.localeService.initLanguage(lang);
     this.translateService.onLangChange.subscribe({
       next: (lang) => {
         this.connectionError = Object.keys(lang.translations).length == 0;
       }
     });
+    this.localeService.initLanguage(lang);
 
     this.colorsService.replaceCSSColorFromEnv(this.stringTransformService.decode(environment.colors));
     this.colorsService.replaceCSSColorsFromCookies();

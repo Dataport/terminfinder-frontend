@@ -1,6 +1,15 @@
 /// <reference types="@angular/localize" />
 
-import { importProvidersFrom, isDevMode, LOCALE_ID, provideZoneChangeDetection } from '@angular/core';
+import {
+  importProvidersFrom,
+  inject,
+  isDevMode,
+  LOCALE_ID,
+  provideAppInitializer,
+  provideZoneChangeDetection
+} from '@angular/core';
+import { firstValueFrom } from 'rxjs';
+import { LocalStorageService } from './app/shared/services/data-service/local-storage.service';
 import { appRoutes } from './app/app.module';
 import { environment } from './environments/environment';
 import { LogLevel } from './app/shared/services/logging/logLevel';
@@ -27,7 +36,7 @@ import { FormsModule, ReactiveFormsModule } from '@angular/forms';
 import { provideRouter, withHashLocation } from '@angular/router';
 import { NgOptimizedImage } from '@angular/common';
 import { ClipboardModule } from 'ngx-clipboard';
-import { provideTranslateService } from '@ngx-translate/core';
+import { provideTranslateService, TranslateService } from '@ngx-translate/core';
 import { AppComponent } from './app/app.component';
 import { provideTranslateHttpLoader } from '@ngx-translate/http-loader';
 
@@ -53,6 +62,14 @@ bootstrapApplication(AppComponent, {
       NgOptimizedImage,
       ToastrModule.forRoot()
     ),
+    provideAppInitializer(() => {
+      const localeService = inject(LocaleService);
+      localeService.initLanguage(inject(LocalStorageService).get('language'));
+
+      return firstValueFrom(inject(TranslateService).use(localeService.getLanguageCodeWithAddressing())).catch(
+        () => undefined
+      );
+    }),
     provideTranslateService({
       fallbackLang:
         environment.locale === 'de-DE' ? environment.locale + '-' + environment.addressing : environment.locale,

@@ -107,6 +107,6 @@
     "@parcel/watcher@2.6.0": true,
     "core-js@3.51.0": true,
     "msgpackr-extract@3.0.7": true,
-    "cypress@16.3.0": true
+    "cypress@16.4.0": true
   }
 }

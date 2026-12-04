@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:83a129e7-8e17-44c1-8ff2-57a8cc5cc13c",
+  "serialNumber": "urn:uuid:bb93c48f-53e1-4c56-b831-ec95977865a9",
   "metadata": {
-    "timestamp": "2026-12-01T07:23:53.709Z",
+    "timestamp": "2026-12-04T09:44:10.979Z",
     "tools": {
       "components": [
         {
@@ -1914,8 +1914,8 @@
     {
       "type": "library",
       "name": "yargs",
-      "version": "18.0.0",
-      "bom-ref": "terminfinder@0.0.0|yargs@18.0.0",
+      "version": "18.2.0",
+      "bom-ref": "terminfinder@0.0.0|yargs@18.2.0",
       "description": "yargs the modern, pirate-themed, successor to optimist.",
       "licenses": [
         {
@@ -1925,7 +1925,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/yargs@18.0.0",
+      "purl": "pkg:npm/yargs@18.2.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/yargs/yargs.git",
@@ -1943,12 +1943,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/yargs/-/yargs-18.0.0.tgz",
+          "url": "https://registry.npmjs.org/yargs/-/yargs-18.2.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "e1412a75cd916061d973b0e8caa92baa2967de9f57d83655c5a19bc219f6a62eccad16a029a39c20a7bc2f73b161c6e15cb80b1544b7cc062e4232814209ae36"
+              "content": "f4ea4a38b79aa0d15e704a7b3fa8986f3cdeff90aa5a81fb37748cb3feb2d571789ccbc532ca44199cc9eae162f4c990c17872cea62848428ededbc0dd9fe8db"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1968,8 +1968,8 @@
         {
           "type": "library",
           "name": "string-width",
-          "version": "7.2.0",
-          "bom-ref": "terminfinder@0.0.0|yargs@18.0.0|string-width@7.2.0",
+          "version": "8.3.0",
+          "bom-ref": "terminfinder@0.0.0|yargs@18.2.0|string-width@8.3.0",
           "author": "Sindre Sorhus",
           "description": "Get the visual width of a string - the number of columns required to display it",
           "licenses": [
@@ -1980,7 +1980,7 @@
               }
             }
           ],
-          "purl": "pkg:npm/string-width@7.2.0",
+          "purl": "pkg:npm/string-width@8.3.0",
           "externalReferences": [
             {
               "url": "git+https://github.com/sindresorhus/string-width.git",
@@ -1998,12 +1998,12 @@
               "comment": "as detected from PackageJson property \"bugs.url\""
             },
             {
-              "url": "https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz",
+              "url": "https://registry.npmjs.org/string-width/-/string-width-8.3.0.tgz",
               "type": "distribution",
               "hashes": [
                 {
                   "alg": "SHA-512",
-                  "content": "b6c693224296f5be0df80123f92540f96849cd5effccc85c4aeefc98b2964a4edc5cc3921ec04a15652cd1f5b0abc4322b73202414115fa19b8b89186ddbc691"
+                  "content": "65b9993342428a140df757569f1a22a53d8a384c87a84c9f4575328ee4615bc6ffc67a8f0e8ab88161150294d56bd75bdb037c9a6a229201416e387bd7e70679"
                 }
               ],
               "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2012,62 +2012,11 @@
           "properties": [
             {
               "name": "cdx:npm:package:constraint:engine:node",
-              "value": ">=18"
+              "value": ">=20"
             },
             {
               "name": "cdx:npm:package:path",
               "value": "node_modules/yargs/node_modules/string-width"
-            }
-          ]
-        },
-        {
-          "type": "library",
-          "name": "emoji-regex",
-          "version": "10.6.0",
-          "bom-ref": "terminfinder@0.0.0|yargs@18.0.0|emoji-regex@10.6.0",
-          "author": "Mathias Bynens",
-          "description": "A regular expression to match all Emoji-only symbols as per the Unicode Standard.",
-          "licenses": [
-            {
-              "license": {
-                "id": "MIT",
-                "acknowledgement": "declared"
-              }
-            }
-          ],
-          "purl": "pkg:npm/emoji-regex@10.6.0",
-          "externalReferences": [
-            {
-              "url": "git+https://github.com/mathiasbynens/emoji-regex.git",
-              "type": "vcs",
-              "comment": "as detected from PackageJson property \"repository.url\""
-            },
-            {
-              "url": "https://mths.be/emoji-regex",
-              "type": "website",
-              "comment": "as detected from PackageJson property \"homepage\""
-            },
-            {
-              "url": "https://github.com/mathiasbynens/emoji-regex/issues",
-              "type": "issue-tracker",
-              "comment": "as detected from PackageJson property \"bugs.url\""
-            },
-            {
-              "url": "https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.6.0.tgz",
-              "type": "distribution",
-              "hashes": [
-                {
-                  "alg": "SHA-512",
-                  "content": "b68508f38612e589b15b6d7d7ab9e2583d022153a8e3ac46282a2578d41180ecc3a2b8018b5bf80fbd7f385ce00fd18ed9418a22fd42dd2a7c0c09f4fa3e70ec"
-                }
-              ],
-              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
-            }
-          ],
-          "properties": [
-            {
-              "name": "cdx:npm:package:path",
-              "value": "node_modules/yargs/node_modules/emoji-regex"
             }
           ]
         }
@@ -2553,8 +2502,8 @@
       "type": "library",
       "name": "sourcemap-codec",
       "group": "@jridgewell",
-      "version": "1.5.5",
-      "bom-ref": "terminfinder@0.0.0|@jridgewell/sourcemap-codec@1.5.5",
+      "version": "1.6.0",
+      "bom-ref": "terminfinder@0.0.0|@jridgewell/sourcemap-codec@1.6.0",
       "author": "Justin Ridgewell",
       "description": "Encode/decode sourcemap mappings",
       "licenses": [
@@ -2565,7 +2514,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40jridgewell/sourcemap-codec@1.5.5",
+      "purl": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/jridgewell/sourcemaps.git#packages/sourcemap-codec",
@@ -2583,12 +2532,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.5.5.tgz",
+          "url": "https://registry.npmjs.org/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.6.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "71843ddf5d20aeac6e7966e5f96b885086a251a0dc8fb58eab97d58449633558117ce52163d7f2db34ef7e8a96b2779b87c4a5ef45527056c80af2672ca0743a"
+              "content": "4fb8dffb9ce0b191f0349e25bd0eff69ecdbca4d27357fb32555a998703b558b04c7b6bbaabe5183921bb4916a920cdee58dacaeeab545463c43cdfb39dee217"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -4504,8 +4453,8 @@
     {
       "type": "library",
       "name": "readdirp",
-      "version": "5.0.0",
-      "bom-ref": "terminfinder@0.0.0|readdirp@5.0.0",
+      "version": "5.1.1",
+      "bom-ref": "terminfinder@0.0.0|readdirp@5.1.1",
       "author": "Thorsten Lorenz",
       "description": "Recursive version of fs.readdir with small RAM & CPU footprint",
       "licenses": [
@@ -4516,7 +4465,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/readdirp@5.0.0",
+      "purl": "pkg:npm/readdirp@5.1.1",
       "externalReferences": [
         {
           "url": "git+https://github.com/paulmillr/readdirp.git",
@@ -4534,12 +4483,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/readdirp/-/readdirp-5.0.0.tgz",
+          "url": "https://registry.npmjs.org/readdirp/-/readdirp-5.1.1.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "f6efd7435a6fad0b58c8ca597bb0d72afda9e4236fc95c33501eae84b0274301cc4a028c051eb695cec01e58da7ad79e1d79f5d574c068b2d4559615672b9105"
+              "content": "2a4a3e6395d0e9f33e09edddab79bd606c6769c619625f5c035c198da17755baf2d8bde2d6a560f3e08080d3ec5d102b3cc50c09a391ee86bd36a9ed738dc928"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -5929,7 +5878,7 @@
         "terminfinder@0.0.0|@babel/core@7.29.7",
         "terminfinder@0.0.0|@types/babel__core@7.20.5",
         "terminfinder@0.0.0|tinyglobby@0.2.15",
-        "terminfinder@0.0.0|yargs@18.0.0"
+        "terminfinder@0.0.0|yargs@18.2.0"
       ]
     },
     {
@@ -6068,14 +6017,14 @@
       "dependsOn": [
         "terminfinder@0.0.0|@angular/compiler@21.2.26",
         "terminfinder@0.0.0|@babel/core@7.29.7",
-        "terminfinder@0.0.0|@jridgewell/sourcemap-codec@1.5.5",
+        "terminfinder@0.0.0|@jridgewell/sourcemap-codec@1.6.0",
         "terminfinder@0.0.0|chokidar@5.0.0",
         "terminfinder@0.0.0|convert-source-map@1.9.0",
         "terminfinder@0.0.0|reflect-metadata@0.2.2",
         "terminfinder@0.0.0|semver@7.7.4",
         "terminfinder@0.0.0|tslib@2.8.1",
         "terminfinder@0.0.0|typescript@5.9.3",
-        "terminfinder@0.0.0|yargs@18.0.0"
+        "terminfinder@0.0.0|yargs@18.2.0"
       ]
     },
     {
@@ -6132,26 +6081,22 @@
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|yargs@18.0.0",
+      "ref": "terminfinder@0.0.0|yargs@18.2.0",
       "dependsOn": [
         "terminfinder@0.0.0|cliui@9.0.1",
         "terminfinder@0.0.0|escalade@3.2.0",
         "terminfinder@0.0.0|get-caller-file@2.0.5",
-        "terminfinder@0.0.0|yargs@18.0.0|string-width@7.2.0",
+        "terminfinder@0.0.0|yargs@18.2.0|string-width@8.3.0",
         "terminfinder@0.0.0|y18n@5.0.8",
         "terminfinder@0.0.0|yargs-parser@22.0.0"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|yargs@18.0.0|string-width@7.2.0",
+      "ref": "terminfinder@0.0.0|yargs@18.2.0|string-width@8.3.0",
       "dependsOn": [
-        "terminfinder@0.0.0|yargs@18.0.0|emoji-regex@10.6.0",
         "terminfinder@0.0.0|get-east-asian-width@1.6.0",
         "terminfinder@0.0.0|strip-ansi@7.2.0"
       ]
-    },
-    {
-      "ref": "terminfinder@0.0.0|yargs@18.0.0|emoji-regex@10.6.0"
     },
     {
       "ref": "terminfinder@0.0.0|dayjs@1.11.21"
@@ -6185,7 +6130,7 @@
     {
       "ref": "terminfinder@0.0.0|chokidar@5.0.0",
       "dependsOn": [
-        "terminfinder@0.0.0|readdirp@5.0.0"
+        "terminfinder@0.0.0|readdirp@5.1.1"
       ]
     },
     {
@@ -6198,7 +6143,7 @@
       "ref": "terminfinder@0.0.0|source-map@0.7.6"
     },
     {
-      "ref": "terminfinder@0.0.0|@jridgewell/sourcemap-codec@1.5.5"
+      "ref": "terminfinder@0.0.0|@jridgewell/sourcemap-codec@1.6.0"
     },
     {
       "ref": "terminfinder@0.0.0|convert-source-map@1.9.0"
@@ -6391,7 +6336,7 @@
       "ref": "terminfinder@0.0.0|require-from-string@2.0.2"
     },
     {
-      "ref": "terminfinder@0.0.0|readdirp@5.0.0"
+      "ref": "terminfinder@0.0.0|readdirp@5.1.1"
     },
     {
       "ref": "terminfinder@0.0.0|@babel/helper-validator-identifier@7.29.7"
@@ -6405,7 +6350,7 @@
     {
       "ref": "terminfinder@0.0.0|@jridgewell/gen-mapping@0.3.13",
       "dependsOn": [
-        "terminfinder@0.0.0|@jridgewell/sourcemap-codec@1.5.5",
+        "terminfinder@0.0.0|@jridgewell/sourcemap-codec@1.6.0",
         "terminfinder@0.0.0|@jridgewell/trace-mapping@0.3.31"
       ]
     },
@@ -6413,7 +6358,7 @@
       "ref": "terminfinder@0.0.0|@jridgewell/trace-mapping@0.3.31",
       "dependsOn": [
         "terminfinder@0.0.0|@jridgewell/resolve-uri@3.1.2",
-        "terminfinder@0.0.0|@jridgewell/sourcemap-codec@1.5.5"
+        "terminfinder@0.0.0|@jridgewell/sourcemap-codec@1.6.0"
       ]
     },
     {

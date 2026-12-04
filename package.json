@@ -73,7 +73,7 @@
     "@fortawesome/fontawesome-free": "7.2.0",
     "@stylistic/eslint-plugin": "6.0.1",
     "@types/jest": "30.0.0",
-    "@types/node": "26.6.7",
+    "@types/node": "26.6.11",
     "@typescript-eslint/eslint-plugin": "8.74.0",
     "@typescript-eslint/parser": "8.74.0",
     "btoa": "1.2.1",

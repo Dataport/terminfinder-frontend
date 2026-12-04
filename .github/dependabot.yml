@@ -47,6 +47,10 @@ updates:
       - dependency-name: "@angular*"
       - dependency-name: "@ng-bootstrap/ng-bootstrap"
     ignore:
+      - dependency-name: "@angular*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@ng-bootstrap/ng-bootstrap"
+        update-types: ["version-update:semver-major"]
       - dependency-name: "@angular-devkit/architect"
         versions: [">=0.2200.0"]
     groups:

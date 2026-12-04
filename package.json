@@ -73,17 +73,17 @@
     "@fortawesome/fontawesome-free": "7.2.0",
     "@stylistic/eslint-plugin": "6.0.1",
     "@types/jest": "30.0.0",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "@typescript-eslint/eslint-plugin": "8.74.0",
     "@typescript-eslint/parser": "8.74.0",
     "btoa": "1.2.1",
     "cors": "2.8.6",
-    "cypress": "16.3.0",
+    "cypress": "16.4.0",
     "dayjs": "1.11.21",
     "eslint": "9.39.4",
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-import": "2.32.0",
-    "eslint-plugin-jest": "29.17.1",
+    "eslint-plugin-jest": "29.17.2",
     "eslint-plugin-jsdoc": "65.5.3",
     "eslint-plugin-prefer-arrow": "1.2.3",
     "eslint-plugin-prettier": "5.5.5",
@@ -107,6 +107,6 @@
     "@parcel/watcher@2.6.0": true,
     "core-js@3.51.0": true,
     "msgpackr-extract@3.0.7": true,
-    "cypress@16.3.0": true
+    "cypress@16.4.0": true
   }
 }

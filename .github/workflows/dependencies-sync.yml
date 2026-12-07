@@ -4,16 +4,20 @@ name: dependencies-sync
 # branch onto main so already merged commits are not carried along.
 
 on:
-  push:
+  pull_request_target:
+    types: [ closed ]
     branches:
       - 'main'
 
 permissions:
   contents: write
-  pull-requests: read
 
 jobs:
   sync-dependencies:
+    if: >-
+      github.event.pull_request.merged == true &&
+      github.event.pull_request.head.ref == 'dependencies' &&
+      github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
 
     steps:
@@ -23,21 +27,11 @@ jobs:
           ref: main
           fetch-depth: 0
 
-      # No job-level "if" possible: the push event carries no PR context (merged state, head branch), so the merged PR
-      # is looked up via the API inside this step.
       - name: Sync dependencies branch with main
         env:
-          GH_TOKEN: ${{ github.token }}
-          PUSH_SHA: ${{ github.sha }}
+          MERGED_HEAD: ${{ github.event.pull_request.head.sha }}
         run: |
           set -euo pipefail
-
-          MERGED_HEAD=$(gh api "repos/${GITHUB_REPOSITORY}/commits/${PUSH_SHA}/pulls" \
-            --jq "[.[] | select(.merged_at != null and .head.ref == \"dependencies\" and .head.repo.full_name == \"${GITHUB_REPOSITORY}\")] | first | .head.sha // empty")
-          if [ -z "$MERGED_HEAD" ]; then
-            echo "Push is not a merge of the dependencies branch. Nothing to do."
-            exit 0
-          fi
 
           git fetch origin main dependencies --no-tags
           current_head=$(git rev-parse origin/dependencies)

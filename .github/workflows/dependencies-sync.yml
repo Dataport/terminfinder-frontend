@@ -1,5 +1,8 @@
 name: dependencies-sync
 
+# After the dependencies PR is squash-merged into main, rebases the dependencies
+# branch onto main so already merged commits are not carried along.
+
 on:
   pull_request_target:
     types: [ closed ]

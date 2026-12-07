@@ -1,9 +1,14 @@
 export class ValidatorConstants {
   /**
-   * valid chars for names and locations
-   * */
-  public static readonly CHAR_REGEX =
-    '^[0-9a-zA-ZáàâäãåçéèêëíìîïñøØóòôöõúùûüýÿßæåÅÁÀÂÄÃÅÇÉÈÊËÍÌÎÏÑÓÒÔÖÕÚÙÛÜÝŸÆ' + '´`\'+\\-_,.;:!?§$€@#\\/()=%&*" ]*$';
+   * Valid chars for names and locations: letters, marks and numbers of any script plus a set of punctuation characters.
+   * Must be used with the "u" (unicode) flag.
+   * - \p{L(etter)} = Any kind of letter from any language
+   * - \p{M(ark)} = A character intended to be combined with another character (e.g. accents, umlauts, enclosing boxes, etc.)
+   * - \p{N(umber)} = Any kind of numeric character in any script
+   * - ´`'+-_,.;:!?§$€@#()=%&*" = punctuation characters
+   * - space
+   */
+  public static readonly CHAR_REGEX = '^[\\p{L}\\p{M}\\p{N}´`\'+\\-_,.;:!?§$€@#()=%&*" ]*$';
 
   /**
    * maximum length of all input fields

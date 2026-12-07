@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:1f3514de-ff23-400d-90f8-8398f7cbafe4",
+  "serialNumber": "urn:uuid:c1cd914f-db68-487d-959d-8a4030b916ab",
   "metadata": {
-    "timestamp": "2026-12-01T06:53:03.309Z",
+    "timestamp": "2026-12-07T09:17:50.417Z",
     "tools": {
       "components": [
         {
@@ -958,8 +958,8 @@
     {
       "type": "library",
       "name": "calendar-link",
-      "version": "2.11.2",
-      "bom-ref": "terminfinder@0.0.0|calendar-link@2.11.2",
+      "version": "2.12.0",
+      "bom-ref": "terminfinder@0.0.0|calendar-link@2.12.0",
       "author": "Anand Chowdhary",
       "description": "📅 Calendar link generator for popular services, like Google, Outlook, and Yahoo.",
       "licenses": [
@@ -970,7 +970,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/calendar-link@2.11.2",
+      "purl": "pkg:npm/calendar-link@2.12.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/AnandChowdhary/calendar-link.git",
@@ -988,12 +988,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/calendar-link/-/calendar-link-2.11.2.tgz",
+          "url": "https://registry.npmjs.org/calendar-link/-/calendar-link-2.12.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "1e5b8c28f9eb1622a8b00cb532c7c4546eb6e5b97f9f0218d49b27d48ae51d1f4c5fddbe5e377329ec8098e6343f0d7731dd05bb80c09b35dd34dd8a747f8156"
+              "content": "cdbb13b5949ea719462f438be5315dda3a9b19cbc6f68bcbf4d22eebc6d8fd7dc4fcd260ed4ce224c798a34b67fef3b31469c85b8814271653856320e0f6522c"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -5863,7 +5863,7 @@
         "terminfinder@0.0.0|@ngx-translate/http-loader@18.1.0",
         "terminfinder@0.0.0|@popperjs/core@2.11.8",
         "terminfinder@0.0.0|bootstrap@5.3.9",
-        "terminfinder@0.0.0|calendar-link@2.11.2",
+        "terminfinder@0.0.0|calendar-link@2.12.0",
         "terminfinder@0.0.0|core-js@3.51.0",
         "terminfinder@0.0.0|dompurify@3.5.0",
         "terminfinder@0.0.0|moment@2.31.0",
@@ -6001,7 +6001,7 @@
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|calendar-link@2.11.2",
+      "ref": "terminfinder@0.0.0|calendar-link@2.12.0",
       "dependsOn": [
         "terminfinder@0.0.0|dayjs@1.11.21"
       ]

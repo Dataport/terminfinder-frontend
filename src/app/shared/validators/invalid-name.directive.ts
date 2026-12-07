@@ -3,8 +3,8 @@ import { AbstractControl, NG_VALIDATORS, Validator, ValidatorFn } from '@angular
 import { ValidatorConstants } from '../constants/validatorConstants';
 
 export function invalidNameValidator(): ValidatorFn {
-  const nameRe = new RegExp(ValidatorConstants.CHAR_REGEX);
-  const emptyStringRe = new RegExp('^[ ]+$');
+  const nameRe = new RegExp(ValidatorConstants.CHAR_REGEX, 'u');
+  const emptyStringRe = /^ +$/;
   return (control: AbstractControl): { [key: string]: any } | null => {
     const matches =
       control.value === null ||

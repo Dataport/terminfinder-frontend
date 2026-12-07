@@ -16,13 +16,6 @@ import { LogLevel } from './app/shared/services/logging/logLevel';
 import { LocaleService } from './app/shared/services/locale/locale.service';
 import { HTTP_INTERCEPTORS, provideHttpClient, withInterceptorsFromDi } from '@angular/common/http';
 import { DisableCacheInterceptor } from './app/disable-cache-interceptor';
-import {
-  NgbDateParserFormatter,
-  NgbDatepickerModule,
-  NgbModule,
-  NgbTimepickerModule
-} from '@ng-bootstrap/ng-bootstrap';
-import { NgbDateCustomParserFormatter } from './app/shared/formatters/NgbDateCustomParserFormatter';
 import { BasicAuthInterceptor } from './app/basic-auth-interceptor';
 import { DateTimeGeneratorService } from './app/shared/services/generators';
 import { AppStateService } from './app/shared/services/app-state/app-state.service';
@@ -55,10 +48,7 @@ bootstrapApplication(AppComponent, {
       BrowserModule,
       FormsModule,
       ReactiveFormsModule,
-      NgbDatepickerModule,
-      NgbTimepickerModule,
       ClipboardModule,
-      NgbModule,
       NgOptimizedImage,
       ToastrModule.forRoot()
     ),
@@ -81,7 +71,6 @@ bootstrapApplication(AppComponent, {
       useFactory: (localeService: LocaleService) => localeService.getLocale().languageCode
     },
     { provide: HTTP_INTERCEPTORS, useClass: DisableCacheInterceptor, multi: true },
-    { provide: NgbDateParserFormatter, useClass: NgbDateCustomParserFormatter },
     { provide: HTTP_INTERCEPTORS, useClass: BasicAuthInterceptor, multi: true },
     DateTimeGeneratorService,
     AppStateService,

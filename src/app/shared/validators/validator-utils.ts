@@ -82,18 +82,6 @@ export class ValidatorUtils {
     return result;
   }
 
-  public static parseNgbDateStructFromMoment(value: moment.Moment, localeId: string): NgbDateStruct {
-    if (NullableUtils.isObjectNullOrUndefined(value)) {
-      throw new Error(`Submitted value for value is null or undefined`);
-    }
-    if (NullableUtils.isObjectNullOrUndefined(localeId)) {
-      throw new Error(`Submitted value for localeId is null or undefined`);
-    }
-
-    value.locale(localeId);
-    return { year: value.year(), month: value.month() + 1, day: value.date() };
-  }
-
   public static reformatDateString(date: string, localeId: string): string {
     if (NullableUtils.isStringNullOrWhitespace(date)) {
       throw new Error(`Submitted value for date is null or undefined`);

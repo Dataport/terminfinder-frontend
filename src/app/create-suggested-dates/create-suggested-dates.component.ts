@@ -113,7 +113,7 @@ export class CreateSuggestedDatesComponent implements OnInit {
     if (NullableUtils.isObjectNullOrUndefined(value)) {
       return null;
     }
-    return value.format(ApiConstants.FORMAT_DATE_TIME);
+    return value.format(ApiConstants.FORMAT_DATE);
   }
 
   private static formatDateTime(value: Dayjs): string | null {

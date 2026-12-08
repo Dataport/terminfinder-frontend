@@ -1,7 +1,7 @@
 import { PollFormHelperService } from './poll-form-helper.service';
 import { TestBed } from '@angular/core/testing';
 import { VotingStatusType } from '../shared/models';
-import moment from 'moment';
+import dayjs from '../shared/utils/dayjs';
 import { TranslateService } from '@ngx-translate/core';
 import * as de from '../../locales/de-DE-du.json';
 
@@ -10,7 +10,7 @@ describe('PollFormHelperService', () => {
   let translateServiceMock: jest.Mocked<TranslateService>;
 
   beforeAll(() => {
-    moment.locale('de');
+    dayjs.locale('de');
   });
 
   beforeEach(() => {
@@ -104,19 +104,19 @@ describe('PollFormHelperService', () => {
     service.appointment.suggestedDates = [
       {
         suggestedDateId: '1',
-        startDate: '2024-01-10T00:00:00.000Z',
-        startTime: '2024-01-10T12:00:00.000Z',
-        endDate: '2024-01-11T00:00:00.000Z',
-        endTime: '2024-01-11T06:00:00.000Z',
+        startDate: '2026-01-10T00:00:00.000Z',
+        startTime: '2026-01-10T12:00:00.000Z',
+        endDate: '2026-01-11T00:00:00.000Z',
+        endTime: '2026-01-11T06:00:00.000Z',
         description: 'description',
         hasVotings: true
       },
       {
         suggestedDateId: '2',
-        startDate: '2024-01-20T00:00:00.000Z',
-        startTime: '2024-01-20T13:00:00.000Z',
+        startDate: '2026-01-20T00:00:00.000Z',
+        startTime: '2026-01-20T13:00:00.000Z',
         endDate: '',
-        endTime: '2024-01-21T18:00:00.000Z',
+        endTime: '2026-01-21T18:00:00.000Z',
         description: 'a different description',
         hasVotings: true
       }
@@ -166,7 +166,7 @@ describe('PollFormHelperService', () => {
     expect(encodeURIComponentMock).toHaveBeenCalledWith(
       [
         'sep=,',
-        `Teilnehmende,${moment('2024-01-10T12:00:00.000Z').format('MM/DD/YYYY [um] h:mm A')} bis ${moment('2024-01-11T06:00:00.000Z').format('MM/DD/YYYY [um] h:mm A')},${moment('2024-01-20T13:00:00.000Z').format('MM/DD/YYYY [um] h:mm A')} bis um ${moment('2024-01-21T18:00:00.000Z').format('h:mm A')}`,
+        `Teilnehmende,${dayjs('2026-01-10T12:00:00.000Z').format('DD.MM.YYYY [um] HH:mm')} bis ${dayjs('2026-01-11T06:00:00.000Z').format('DD.MM.YYYY [um] HH:mm')},${dayjs('2026-01-20T13:00:00.000Z').format('DD.MM.YYYY [um] HH:mm')} bis um ${dayjs('2026-01-21T18:00:00.000Z').format('HH:mm')}`,
         'John Doe,zugesagt,abgelehnt',
         '"""Doe"", ""Jane""",vorbehaltlich,unbekannt'
       ].join('\n')

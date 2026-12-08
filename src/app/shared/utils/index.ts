@@ -1,2 +1,2 @@
-export * from './moment-utils';
+export * from './date-utils';
 export * from './nullable-utils';

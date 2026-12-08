@@ -13,7 +13,7 @@ import { invalidNameValidator } from '../shared/validators/invalid-name.directiv
 import { ValidatorConstants } from '../shared/constants/validatorConstants';
 import { ApiConstants } from '../shared/constants/apiConstants';
 import { ics } from 'calendar-link';
-import moment from 'moment';
+import dayjs from '../shared/utils/dayjs';
 import { TranslateService } from '@ngx-translate/core';
 import { escapeCSVCell, generateCSVFileName } from './csv-utils';
 
@@ -93,19 +93,19 @@ export class PollFormHelperService {
   }
 
   private formatSuggestedDateAsRange(dates: SuggestedDate) {
-    const parts = [moment(dates.startDate).format('L')];
+    const parts = [dayjs(dates.startDate).format('L')];
 
     if (dates.startTime) {
-      const time = moment(dates.startTime).format('LT');
+      const time = dayjs(dates.startTime).format('LT');
       parts.push(this.translate.instant('time.timeAt', { time }));
     }
     if (dates.endDate || dates.endTime) {
-      const date = dates.endDate ? moment(dates.endDate).format('L') : '';
+      const date = dates.endDate ? dayjs(dates.endDate).format('L') : '';
       parts.push(this.translate.instant('date.dateTo', { date }).trim());
     }
 
     if (dates.endTime) {
-      const time = moment(dates.endTime).format('LT');
+      const time = dayjs(dates.endTime).format('LT');
       parts.push(this.translate.instant('time.timeAt', { time }));
     }
     return parts.join(' ');
@@ -209,8 +209,8 @@ export class PollFormHelperService {
         title: this.appointment.title + ' von ' + this.appointment.name,
         location: this.appointment.location,
         description: description,
-        start: date.startTime ? moment(date.startTime) : moment.utc(date.startDate),
-        end: date.endTime ? moment(date.endTime) : moment.utc(date.endDate).add(1, 'd'),
+        start: date.startTime ? dayjs(date.startTime) : dayjs.utc(date.startDate),
+        end: date.endTime ? dayjs(date.endTime) : dayjs.utc(date.endDate).add(1, 'day'),
         allDay: !date.startTime
       });
     } else {
@@ -218,7 +218,7 @@ export class PollFormHelperService {
         title: this.appointment.title + ' von ' + this.appointment.name,
         location: this.appointment.location,
         description: description,
-        start: date.startTime ? moment(date.startTime) : moment.utc(date.startDate),
+        start: date.startTime ? dayjs(date.startTime) : dayjs.utc(date.startDate),
         allDay: !date.startTime
       });
     }

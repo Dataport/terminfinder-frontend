@@ -1,6 +1,6 @@
 import { Directive, forwardRef, LOCALE_ID, inject } from '@angular/core';
 import { NG_VALIDATORS, UntypedFormControl, Validator, ValidatorFn } from '@angular/forms';
-import moment from 'moment';
+import dayjs, { toDayjsLocale } from '../utils/dayjs';
 import { NullableUtils } from '../utils';
 import { ValidatorConstants } from '../constants/validatorConstants';
 
@@ -12,7 +12,7 @@ export function dateValidator(localeId: string): ValidatorFn {
       isValid = true;
     } else {
       isValid = !NullableUtils.isStringNullOrEmpty(control.value)
-        ? moment(control.value, ValidatorConstants.MOMENT_FORMAT_DATE_VARIATIONS, localeId, true).isValid()
+        ? dayjs(control.value, ValidatorConstants.FORMAT_DATE_VARIATIONS, toDayjsLocale(localeId), true).isValid()
         : true;
     }
     return isValid

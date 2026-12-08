@@ -6,8 +6,8 @@ import { Router } from '@angular/router';
   providedIn: 'root'
 })
 export class LinkGeneratorService {
-  private appStateService = inject(AppStateService);
-  private router = inject(Router);
+  private readonly appStateService = inject(AppStateService);
+  private readonly router = inject(Router);
 
   public generateAdminLink(): string {
     return `${this.router.createUrlTree([

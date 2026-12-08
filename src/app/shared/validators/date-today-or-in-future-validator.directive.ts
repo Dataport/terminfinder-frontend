@@ -52,8 +52,8 @@ export function dateInFutureOrTodayValidator(
   ]
 })
 export class DateTodayOrInFutureValidatorDirective implements Validator {
-  private localeId = inject(LOCALE_ID);
-  private dateTimeGenerator = inject(DateTimeGeneratorService);
+  private readonly localeId = inject(LOCALE_ID);
+  private readonly dateTimeGenerator = inject(DateTimeGeneratorService);
 
   validator: Function;
 

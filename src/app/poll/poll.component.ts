@@ -44,14 +44,14 @@ import { TranslatePipe, TranslateService } from '@ngx-translate/core';
   ]
 })
 export class PollComponent implements OnInit {
-  private route = inject(ActivatedRoute);
-  private logger = inject(Logger);
-  private dataRepoService = inject(DataRepositoryService);
-  private appStateService = inject(AppStateService);
+  private readonly route = inject(ActivatedRoute);
+  private readonly logger = inject(Logger);
+  private readonly dataRepoService = inject(DataRepositoryService);
+  private readonly appStateService = inject(AppStateService);
+  private readonly routeTitle = inject(RouteTitleService);
+  private readonly changeDetector = inject(ChangeDetectorRef);
+  private readonly translate = inject(TranslateService);
   formHelper = inject(PollFormHelperService);
-  private routeTitle = inject(RouteTitleService);
-  private changeDetector = inject(ChangeDetectorRef);
-  private translate = inject(TranslateService);
 
   model: Appointment;
   apiError: Message;

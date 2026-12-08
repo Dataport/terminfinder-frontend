@@ -16,7 +16,7 @@ import { TranslatePipe } from '@ngx-translate/core';
   ]
 })
 export class SuggestedDateComponent {
-  private localeService = inject(LocaleService);
+  private readonly localeService = inject(LocaleService);
 
   readonly date = input<SuggestedDate>(undefined);
   readonly index = input<number>(undefined);

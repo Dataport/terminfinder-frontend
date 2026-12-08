@@ -15,8 +15,8 @@ import { AppointmentPasswordValidationResult } from '../../models/api-data-v1-dt
   providedIn: 'root'
 })
 export class DataRepositoryService {
-  private apiDataService = inject(ApiDataService);
-  private logger = inject(Logger);
+  private readonly apiDataService = inject(ApiDataService);
+  private readonly logger = inject(Logger);
 
   /**
    * Get the api version number

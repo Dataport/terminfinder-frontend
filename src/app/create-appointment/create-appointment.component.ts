@@ -38,10 +38,10 @@ import { TranslatePipe } from '@ngx-translate/core';
   ]
 })
 export class CreateAppointmentComponent implements OnInit {
-  private appStateService = inject(AppStateService);
-  private logger = inject(Logger);
-  private router = inject(Router);
-  private routeTitle = inject(RouteTitleService);
+  private readonly appStateService = inject(AppStateService);
+  private readonly logger = inject(Logger);
+  private readonly router = inject(Router);
+  private readonly routeTitle = inject(RouteTitleService);
 
   detailsForm: UntypedFormGroup;
   model: Appointment;

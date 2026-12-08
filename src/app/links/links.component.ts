@@ -22,12 +22,12 @@ import { NgOptimizedImage } from '@angular/common';
   ]
 })
 export class LinksComponent implements OnInit {
-  private appStateService = inject(AppStateService);
-  private linkGeneratorService = inject(LinkGeneratorService);
-  private router = inject(Router);
-  private translate = inject(TranslateService);
-  private toastr = inject(ToastrService);
-  private routeTitle = inject(RouteTitleService);
+  private readonly appStateService = inject(AppStateService);
+  private readonly linkGeneratorService = inject(LinkGeneratorService);
+  private readonly router = inject(Router);
+  private readonly translate = inject(TranslateService);
+  private readonly toastr = inject(ToastrService);
+  private readonly routeTitle = inject(RouteTitleService);
 
   model: Appointment;
   surveyLinkAdmin? = environment.surveyLinkAdmin;

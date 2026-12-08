@@ -7,8 +7,8 @@ import { StringTransformService } from './string-transform.service';
   providedIn: 'root'
 })
 export class ColorsService {
-  private logger = inject(Logger);
-  private stringTransformService = inject(StringTransformService);
+  private readonly logger = inject(Logger);
+  private readonly stringTransformService = inject(StringTransformService);
 
   colors: string[] = [
     'primary',

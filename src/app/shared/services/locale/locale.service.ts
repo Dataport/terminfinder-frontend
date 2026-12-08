@@ -23,7 +23,7 @@ export class LocaleService {
 
   private readonly DEFAULT_LOCALE: string = 'de-DE';
 
-  private _locale: Locale = {
+  private readonly _locale: Locale = {
     languageCode: 'de-DE',
     addressing: 'du'
   };

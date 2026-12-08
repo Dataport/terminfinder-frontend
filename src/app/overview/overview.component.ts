@@ -29,12 +29,12 @@ import { TranslatePipe, TranslateService } from '@ngx-translate/core';
   ]
 })
 export class OverviewComponent implements OnInit {
-  private dataRepoService = inject(DataRepositoryService);
-  private appStateService = inject(AppStateService);
-  private router = inject(Router);
-  private logger = inject(Logger);
-  private routeTitle = inject(RouteTitleService);
-  private translate = inject(TranslateService);
+  private readonly dataRepoService = inject(DataRepositoryService);
+  private readonly appStateService = inject(AppStateService);
+  private readonly router = inject(Router);
+  private readonly logger = inject(Logger);
+  private readonly routeTitle = inject(RouteTitleService);
+  private readonly translate = inject(TranslateService);
 
   model: Appointment;
   apiError: Message;

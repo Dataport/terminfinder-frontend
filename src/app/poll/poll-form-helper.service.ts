@@ -28,8 +28,8 @@ enum FormMode {
  */
 @Injectable()
 export class PollFormHelperService {
-  private fb = inject(UntypedFormBuilder);
-  private translate = inject(TranslateService);
+  private readonly fb = inject(UntypedFormBuilder);
+  private readonly translate = inject(TranslateService);
 
   static readonly MAX_NUMBER_OF_PARTICIPANTS = ApiConstants.MAX_NUMBER_OF_PARTICIPANTS_OF_APPOINTMENT;
   /**

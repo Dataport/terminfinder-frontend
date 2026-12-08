@@ -18,9 +18,9 @@ export interface AppointmentResolverResult {
   providedIn: 'root'
 })
 export class AppointmentResolverService {
-  private appStateService = inject(AppStateService);
-  private dataRepoService = inject(DataRepositoryService);
-  private logger = inject(Logger);
+  private readonly appStateService = inject(AppStateService);
+  private readonly dataRepoService = inject(DataRepositoryService);
+  private readonly logger = inject(Logger);
 
   model: Appointment;
 

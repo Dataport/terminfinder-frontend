@@ -16,8 +16,8 @@ import { LocaleService } from '../locale/locale.service';
   providedIn: 'root'
 })
 export class CanDeactivateGuard {
-  private appStateService = inject(AppStateService);
-  private translate = inject(TranslateService);
+  private readonly appStateService = inject(AppStateService);
+  private readonly translate = inject(TranslateService);
 
   private readonly confirmRoutes: string[] = [
     '/create',
@@ -51,8 +51,8 @@ export class CanDeactivateGuard {
   providedIn: 'root'
 })
 export class NameRequiredGuard {
-  private appStateService = inject(AppStateService);
-  private router = inject(Router);
+  private readonly appStateService = inject(AppStateService);
+  private readonly router = inject(Router);
 
   canActivate(): boolean {
     const appointment: Appointment = this.appStateService.getAppointment();
@@ -68,8 +68,8 @@ export class NameRequiredGuard {
   providedIn: 'root'
 })
 export class TitleRequiredGuard {
-  private appStateService = inject(AppStateService);
-  private router = inject(Router);
+  private readonly appStateService = inject(AppStateService);
+  private readonly router = inject(Router);
 
   canActivate(): boolean {
     const appointment: Appointment = this.appStateService.getAppointment();
@@ -85,8 +85,8 @@ export class TitleRequiredGuard {
   providedIn: 'root'
 })
 export class DatesRequiredGuard {
-  private appStateService = inject(AppStateService);
-  private router = inject(Router);
+  private readonly appStateService = inject(AppStateService);
+  private readonly router = inject(Router);
 
   canActivate(): boolean {
     const appointment: Appointment = this.appStateService.getAppointment();
@@ -102,8 +102,8 @@ export class DatesRequiredGuard {
   providedIn: 'root'
 })
 export class AppointmentIdRequiredGuard {
-  private appStateService = inject(AppStateService);
-  private router = inject(Router);
+  private readonly appStateService = inject(AppStateService);
+  private readonly router = inject(Router);
 
   canActivate(route: ActivatedRouteSnapshot): boolean {
     const appointment: Appointment = this.appStateService.getAppointment();
@@ -125,9 +125,9 @@ export class AppointmentIdRequiredGuard {
   providedIn: 'root'
 })
 export class PasswordRequiredGuard {
-  private appStateService = inject(AppStateService);
-  private dataRepositoryService = inject(DataRepositoryService);
-  private router = inject(Router);
+  private readonly appStateService = inject(AppStateService);
+  private readonly dataRepositoryService = inject(DataRepositoryService);
+  private readonly router = inject(Router);
 
   canActivate(route: ActivatedRouteSnapshot): Promise<boolean> {
     this.initAppointment(route);
@@ -197,7 +197,7 @@ export class PasswordRequiredGuard {
   providedIn: 'root'
 })
 export class DefaultLanguageGuard {
-  private localeService = inject(LocaleService);
+  private readonly localeService = inject(LocaleService);
 
   canActivate(): boolean {
     this.localeService.useDefaultLanguage();

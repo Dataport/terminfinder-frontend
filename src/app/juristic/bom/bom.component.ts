@@ -14,9 +14,9 @@ type AmountOfLicencesElement = { license: string; amount: number };
   imports: [TranslatePipe]
 })
 export class BomComponent implements OnInit {
-  private location = inject(Location);
-  private http = inject(HttpClient);
-  private routeTitle = inject(RouteTitleService);
+  private readonly location = inject(Location);
+  private readonly http = inject(HttpClient);
+  private readonly routeTitle = inject(RouteTitleService);
 
   amountOfLicences: AmountOfLicencesElement[] = [{ license: 'Keine Lizenz gefunden', amount: 0 }];
   summary: LicenseSummary[] = [];

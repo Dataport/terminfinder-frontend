@@ -6,7 +6,7 @@ import { HttpConstants } from './shared/services/data-service';
 
 @Injectable()
 export class BasicAuthInterceptor implements HttpInterceptor {
-  private appStateService = inject(AppStateService);
+  private readonly appStateService = inject(AppStateService);
 
   intercept(req: HttpRequest<any>, next: HttpHandler) {
     const appointment = this.appStateService.getAppointment();

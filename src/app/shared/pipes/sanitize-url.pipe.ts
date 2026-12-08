@@ -5,7 +5,7 @@ import { DomSanitizer } from '@angular/platform-browser';
   name: 'sanitizeUrl'
 })
 export class SanitizeUrlPipe implements PipeTransform {
-  private sanitizer = inject(DomSanitizer);
+  private readonly sanitizer = inject(DomSanitizer);
 
   transform(value: any): any {
     return this.sanitizer.bypassSecurityTrustResourceUrl(value);

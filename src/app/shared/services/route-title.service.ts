@@ -8,8 +8,8 @@ import { NullableUtils } from '../utils';
   providedIn: 'root'
 })
 export class RouteTitleService {
-  private translate = inject(TranslateService);
-  private titleService = inject(Title);
+  private readonly translate = inject(TranslateService);
+  private readonly titleService = inject(Title);
 
   /**
    * Prepends the translated key to the environment title

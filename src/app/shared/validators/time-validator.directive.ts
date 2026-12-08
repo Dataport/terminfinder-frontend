@@ -38,7 +38,7 @@ export function timeValidator(localeId: string): ValidatorFn {
   ]
 })
 export class TimeValidatorDirective implements Validator {
-  private localeId = inject(LOCALE_ID);
+  private readonly localeId = inject(LOCALE_ID);
 
   validator: Function;
 

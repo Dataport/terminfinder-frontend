@@ -32,11 +32,11 @@ import { TranslatePipe, TranslateService } from '@ngx-translate/core';
 export class AppComponent implements OnInit {
   localeService = inject(LocaleService);
   translateService = inject(TranslateService);
-  private logger = inject(Logger);
-  private titleService = inject(Title);
-  private localStorageService = inject(LocalStorageService);
-  private colorsService = inject(ColorsService);
-  private stringTransformService = inject(StringTransformService);
+  private readonly logger = inject(Logger);
+  private readonly titleService = inject(Title);
+  private readonly localStorageService = inject(LocalStorageService);
+  private readonly colorsService = inject(ColorsService);
+  private readonly stringTransformService = inject(StringTransformService);
 
   protected readonly NullableUtils = NullableUtils;
 

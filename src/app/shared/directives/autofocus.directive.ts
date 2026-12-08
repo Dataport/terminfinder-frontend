@@ -2,7 +2,7 @@ import { AfterContentInit, Directive, ElementRef, input, inject } from '@angular
 
 @Directive({ selector: '[appAutoFocus]' })
 export class AutofocusDirective implements AfterContentInit {
-  private el = inject(ElementRef);
+  private readonly el = inject(ElementRef);
 
   public readonly autoFocus = input<boolean>(true);
 

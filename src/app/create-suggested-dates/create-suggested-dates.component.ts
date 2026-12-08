@@ -53,12 +53,12 @@ import { CopyModesBarComponent } from './copy-modes-bar/copy-modes-bar.component
   ]
 })
 export class CreateSuggestedDatesComponent implements OnInit {
-  private appStateService = inject(AppStateService);
-  private localeId = inject(LOCALE_ID);
-  private router = inject(Router);
-  private logger = inject(Logger);
-  private dateTimeGenerator = inject(DateTimeGeneratorService);
-  private routeTitle = inject(RouteTitleService);
+  private readonly appStateService = inject(AppStateService);
+  private readonly localeId = inject(LOCALE_ID);
+  private readonly router = inject(Router);
+  private readonly logger = inject(Logger);
+  private readonly dateTimeGenerator = inject(DateTimeGeneratorService);
+  private readonly routeTitle = inject(RouteTitleService);
 
   protected readonly canCopyMode = (mode: SuggestedDateCopyMode): boolean => this.canCopyLastSuggestedDate(mode);
 

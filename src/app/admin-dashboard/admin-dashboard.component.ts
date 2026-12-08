@@ -27,12 +27,12 @@ import { TranslatePipe, TranslateService } from '@ngx-translate/core';
   ]
 })
 export class AdminDashboardComponent implements OnInit {
-  private appStateService = inject(AppStateService);
-  private dataRepoService = inject(DataRepositoryService);
-  private logger = inject(Logger);
-  private route = inject(ActivatedRoute);
-  private routeTitle = inject(RouteTitleService);
-  private translate = inject(TranslateService);
+  private readonly appStateService = inject(AppStateService);
+  private readonly dataRepoService = inject(DataRepositoryService);
+  private readonly logger = inject(Logger);
+  private readonly route = inject(ActivatedRoute);
+  private readonly routeTitle = inject(RouteTitleService);
+  private readonly translate = inject(TranslateService);
 
   model: Appointment;
   isStarted: boolean;

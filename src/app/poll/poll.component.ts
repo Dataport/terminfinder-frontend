@@ -140,6 +140,13 @@ export class PollComponent implements OnInit {
             `Daten der Teilnehmer erfolgreich versendet - Rückgabe von der API ist: ${JSON.stringify(result)}`,
             result
           );
+          const lastEdited = this.formHelper.lastEditedParticipant;
+          if (lastEdited && NullableUtils.isObjectNullOrUndefined(lastEdited.participantId)) {
+            const knownIds = new Set(this.model.participants?.map((participant) => participant.participantId));
+            lastEdited.participantId = result?.find(
+              (participant) => !knownIds.has(participant.participantId)
+            )?.participantId;
+          }
           this.formHelper.deleteParticipantForm();
           this.initModel();
         })
@@ -188,22 +195,15 @@ export class PollComponent implements OnInit {
           this.formHelper.appointment.participants.length > 0
         ) {
           // pre-select a participant in the select-box
-          let selectedParticipant = this.formHelper.lastEditedParticipant;
-          // if no participant has been edited yet pre-select the first existing participant
-          if (NullableUtils.isObjectNullOrUndefined(selectedParticipant)) {
+          const selectedParticipantId = this.formHelper.lastEditedParticipant?.participantId;
+          // pre-select the recently edited participant, otherwise the first existing participant
+          if (
+            NullableUtils.isObjectNullOrUndefined(selectedParticipantId) ||
+            !this.formHelper.appointment.participants.some((value) => value.participantId === selectedParticipantId)
+          ) {
             this.formHelper.selectFirstParticipant();
           } else {
-            // otherwise select the recently edited participant
-            if (NullableUtils.isObjectNullOrUndefined(selectedParticipant.participantId)) {
-              // if the participant has no participantId yet it has been recently added
-              // -> determine its id by the participants name
-              // FIXME it would be better if the backend returned the participant id when adding a participant
-              selectedParticipant = this.formHelper.appointment.participants.find(
-                (value) => value.name === selectedParticipant.name
-              );
-              this.logger.debug('selectedParticipant:', selectedParticipant);
-            }
-            this.formHelper.selectParticipant(selectedParticipant.participantId);
+            this.formHelper.selectParticipant(selectedParticipantId);
           }
         }
         this.isAppointmentPaused = this.model.status === AppointmentStatusType.Paused;

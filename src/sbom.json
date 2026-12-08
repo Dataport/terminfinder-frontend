@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:1027c940-0817-40c3-a086-6349088baded",
+  "serialNumber": "urn:uuid:7805e910-1115-4c2d-a0fc-8311f48ac4f0",
   "metadata": {
-    "timestamp": "2026-12-08T10:35:42.284Z",
+    "timestamp": "2026-12-08T12:25:09.653Z",
     "tools": {
       "components": [
         {
@@ -5754,6 +5754,7 @@
         "terminfinder@0.0.0|@ngx-translate/http-loader@18.1.0",
         "terminfinder@0.0.0|bootstrap@5.3.9",
         "terminfinder@0.0.0|calendar-link@2.12.0",
+        "terminfinder@0.0.0|dayjs@1.11.21",
         "terminfinder@0.0.0|dompurify@3.5.0",
         "terminfinder@0.0.0|ngx-clipboard@16.0.0",
         "terminfinder@0.0.0|ngx-toastr@19.1.0",

@@ -1,17 +1,17 @@
-import moment from 'moment';
+import dayjs, { Dayjs, toDayjsLocale } from '../utils/dayjs';
 import { ValidatorConstants } from '../constants/validatorConstants';
-import { MomentUtils, NullableUtils } from '../utils';
+import { DateUtils, NullableUtils } from '../utils';
 import { AbstractControl } from '@angular/forms';
 import { NgbDateStruct } from '@ng-bootstrap/ng-bootstrap';
 
 export class ValidatorUtils {
   /**
-   * Serialize date or time from iso string to moment instance
+   * Serialize date or time from iso string to dayjs instance
    * @param {string} value
    * @param {string} localeId
-   * @return {moment.Moment} the parsed value
+   * @return {Dayjs} the parsed value
    */
-  public static parseMomentFromIsoString(value: string, localeId: string): moment.Moment {
+  public static parseFromIsoString(value: string, localeId: string): Dayjs {
     if (NullableUtils.isObjectNullOrUndefined(value)) {
       throw new Error(`Submitted value for value is null or undefined`);
     }
@@ -19,21 +19,21 @@ export class ValidatorUtils {
       throw new Error(`Submitted value for localeId is null or undefined`);
     }
 
-    const result: moment.Moment = moment(value, moment.ISO_8601, localeId, true);
+    const result = dayjs(value).locale(toDayjsLocale(localeId));
     if (!result.isValid()) {
-      throw new Error(`Submitted value ${value} is not a valid moment date string`);
+      throw new Error(`Submitted value ${value} is not a valid date string`);
     }
 
     return result;
   }
 
   /**
-   * Serialize time from moment instance to string
-   * @param {string} value
+   * Serialize time from dayjs instance to string
+   * @param {Dayjs} value
    * @param {string} localeId
-   * @return {moment.Moment} the parsed value
+   * @return {string} the serialized value
    */
-  public static serializeTimeFromMoment(value: moment.Moment, localeId: string): string {
+  public static serializeTime(value: Dayjs, localeId: string): string {
     if (NullableUtils.isObjectNullOrUndefined(value)) {
       throw new Error(`Submitted value for value is null or undefined`);
     }
@@ -41,12 +41,10 @@ export class ValidatorUtils {
       throw new Error(`Submitted value for localeId is null or undefined`);
     }
     if (!value.isValid()) {
-      throw new Error(`Submitted value ${value} is an invalid moment instance`);
+      throw new Error(`Submitted value ${value} is an invalid dayjs instance`);
     }
 
-    value.locale(localeId);
-
-    return value.format(ValidatorConstants.MOMENT_FORMAT_TIME);
+    return value.locale(toDayjsLocale(localeId)).format(ValidatorConstants.FORMAT_TIME);
   }
 
   public static serializeDateFromNgbDateStruct(date: NgbDateStruct, localeId: string): string {
@@ -58,13 +56,13 @@ export class ValidatorUtils {
     }
 
     try {
-      return this.parseMomentFromNgbDateStruct(date, localeId).format(ValidatorConstants.MOMENT_FORMAT_DATE);
+      return this.parseFromNgbDateStruct(date, localeId).format(ValidatorConstants.FORMAT_DATE);
     } catch (e) {
       return '';
     }
   }
 
-  public static parseMomentFromNgbDateStruct(date: NgbDateStruct, localeId: string): moment.Moment {
+  public static parseFromNgbDateStruct(date: NgbDateStruct, localeId: string): Dayjs {
     if (NullableUtils.isObjectNullOrUndefined(date)) {
       throw new Error(`Submitted value for date is null or undefined`);
     }
@@ -72,11 +70,9 @@ export class ValidatorUtils {
       throw new Error(`Submitted value for localeId is null or undefined`);
     }
 
-    const result = moment({ year: date.year, month: date.month - 1, day: date.day })
-      .locale(localeId)
-      .utc(true);
+    const result = dayjs(`${date.year}-${date.month}-${date.day}`, 'YYYY-M-D', toDayjsLocale(localeId), true).utc(true);
     if (!result.isValid()) {
-      throw new Error(`Submitted date is not a valid moment date string`);
+      throw new Error(`Submitted date is not a valid date`);
     }
 
     return result;
@@ -91,7 +87,7 @@ export class ValidatorUtils {
     }
 
     try {
-      return MomentUtils.parseMomentDateFromString(date, localeId).format(ValidatorConstants.MOMENT_FORMAT_DATE);
+      return DateUtils.parseDateFromString(date, localeId).format(ValidatorConstants.FORMAT_DATE);
     } catch (e) {
       return '';
     }
@@ -102,14 +98,14 @@ export class ValidatorUtils {
    * @param control AbstractControl, the control to parse for its value
    * @param localeId string, the localeId that should be used while parsing
    */
-  public static parseDateValue(control: AbstractControl, localeId: string): moment.Moment {
+  public static parseDateValue(control: AbstractControl, localeId: string): Dayjs {
     if (NullableUtils.isObjectNullOrUndefined(control)) {
       throw new Error('control is null or undefined');
     }
 
     const type: string = typeof control.value;
     if (type === 'string') {
-      return MomentUtils.parseMomentDateFromString(control.value, localeId);
+      return DateUtils.parseDateFromString(control.value, localeId);
     } else {
       throw new Error('unknown input type');
     }

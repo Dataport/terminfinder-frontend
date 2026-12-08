@@ -1,10 +1,10 @@
 import { Directive, forwardRef, LOCALE_ID, inject } from '@angular/core';
 import { NG_VALIDATORS, UntypedFormControl, Validator, ValidatorFn } from '@angular/forms';
-import moment from 'moment';
+import { Dayjs } from 'dayjs';
 import { DateTimeGeneratorService } from '../services/generators';
 import { dateValidator } from './date-validator.directive';
 import { ValidatorUtils } from './validator-utils';
-import { MomentUtils, NullableUtils } from '../utils';
+import { DateUtils, NullableUtils } from '../utils';
 
 export function dateInFutureOrTodayValidator(
   localeId: string,
@@ -28,8 +28,8 @@ export function dateInFutureOrTodayValidator(
       input_string = control.value;
     }
 
-    const parsedDate = MomentUtils.parseMomentDateFromString(input_string, localeId);
-    const now: moment.Moment = dateTimeGenerator.now();
+    const parsedDate = DateUtils.parseDateFromString(input_string, localeId);
+    const now: Dayjs = dateTimeGenerator.now();
     const isValidValue = parsedDate.isSame(now, 'day') || parsedDate.isAfter(now);
     return isValidValue
       ? null

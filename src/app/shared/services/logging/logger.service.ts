@@ -5,34 +5,34 @@ import { DateTimeGeneratorService } from '../generators';
 import { LogLevel } from './logLevel';
 import { LogInterface } from './log.interface';
 import { ConsoleProvider } from './console-provider.service';
-import moment from 'moment';
+import { Dayjs } from 'dayjs';
 import { NullableUtils } from '../../utils';
 
 @Injectable()
 export class Logger implements LogInterface {
-  private appState = inject(AppStateService);
-  private dateTimeGenerator = inject(DateTimeGeneratorService);
-  private consoleProvider = inject(ConsoleProvider);
+  private readonly appState = inject(AppStateService);
+  private readonly dateTimeGenerator = inject(DateTimeGeneratorService);
+  private readonly consoleProvider = inject(ConsoleProvider);
 
-  private static readonly LOGGING_MOMENT_DATETIME_FORMAT_DEFAULT_VALUE = 'YYYY-MM-DDTHH:mm:ss.SSSZ';
+  private static readonly LOGGING_DATETIME_FORMAT_DEFAULT_VALUE = 'YYYY-MM-DDTHH:mm:ss.SSSZ';
   private static readonly LOG_LEVEL_THRESHOLD_DEFAULT_VALUE: LogLevel = LogLevel.TRACE;
 
-  public readonly loggingMomentDateTimeFormat: string = Logger.LOGGING_MOMENT_DATETIME_FORMAT_DEFAULT_VALUE;
+  public readonly loggingDateTimeFormat: string = Logger.LOGGING_DATETIME_FORMAT_DEFAULT_VALUE;
   public readonly logLevelThreshold: LogLevel = LogLevel.TRACE;
 
   constructor() {
     const envConfig: EnvConfig = this.appState.getEnvConfig();
 
     const hasLogOptions = !NullableUtils.isObjectNullOrUndefined(envConfig.consoleLoggingOptions);
-    const hasMomentDateTimeFormatConfigValue =
-      hasLogOptions && !NullableUtils.isObjectNullOrUndefined(envConfig.consoleLoggingOptions.momentDateTimeFormat);
-    const haslogLevelThresholdConfigValue =
+    const hasDateTimeFormatConfigValue =
+      hasLogOptions && !NullableUtils.isObjectNullOrUndefined(envConfig.consoleLoggingOptions.dateTimeFormat);
+    const hasLogLevelThresholdConfigValue =
       hasLogOptions && !NullableUtils.isObjectNullOrUndefined(envConfig.consoleLoggingOptions.logLevelThreshold);
 
-    this.loggingMomentDateTimeFormat = hasMomentDateTimeFormatConfigValue
-      ? envConfig.consoleLoggingOptions.momentDateTimeFormat
-      : Logger.LOGGING_MOMENT_DATETIME_FORMAT_DEFAULT_VALUE;
-    this.logLevelThreshold = haslogLevelThresholdConfigValue
+    this.loggingDateTimeFormat = hasDateTimeFormatConfigValue
+      ? envConfig.consoleLoggingOptions.dateTimeFormat
+      : Logger.LOGGING_DATETIME_FORMAT_DEFAULT_VALUE;
+    this.logLevelThreshold = hasLogLevelThresholdConfigValue
       ? envConfig.consoleLoggingOptions.logLevelThreshold
       : Logger.LOG_LEVEL_THRESHOLD_DEFAULT_VALUE;
   }
@@ -79,20 +79,19 @@ export class Logger implements LogInterface {
       loggingPrefix = `${loggingPrefix} ${message}`;
       args.push(loggingPrefix);
     } else {
-      args.push(loggingPrefix);
-      args.push(message);
+      args.push(loggingPrefix, message);
     }
     if (!NullableUtils.isObjectNullOrUndefined(object)) {
       args.push(object);
     }
-    logFunc.apply(null, args);
+    logFunc(...args);
   }
 
   private getCurrentFormattedDateTime(): string {
     return this.formatDateTime(this.dateTimeGenerator.now());
   }
 
-  private formatDateTime(dt: moment.Moment): string {
-    return dt.format(this.loggingMomentDateTimeFormat);
+  private formatDateTime(dt: Dayjs): string {
+    return dt.format(this.loggingDateTimeFormat);
   }
 }

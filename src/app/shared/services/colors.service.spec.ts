@@ -17,7 +17,7 @@ describe('ColorsService', () => {
       error: jest.fn(),
       log: jest.fn(),
       trace: jest.fn(),
-      loggingMomentDateTimeFormat: 'YYYY-MM-DDTHH:mm:ss.SSSZ',
+      loggingDateTimeFormat: 'YYYY-MM-DDTHH:mm:ss.SSSZ',
       logLevelThreshold: 0 // LogLevel.TRACE
     };
 

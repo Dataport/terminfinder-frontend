@@ -11,7 +11,7 @@ import { AppointmentStatusType } from '../shared/models/appointmentStatusType';
 import { PollFormHelperService } from './poll-form-helper.service';
 import { UserNotification, userNotifications } from '../../userNotifications';
 import { environment } from '../../environments/environment';
-import moment from 'moment';
+import dayjs from '../shared/utils/dayjs';
 import { RouteTitleService } from '../shared/services/route-title.service';
 import { MessageBoxComponent } from '../shared/components/message-box/message-box.component';
 import { FormsModule, ReactiveFormsModule } from '@angular/forms';
@@ -66,7 +66,7 @@ export class PollComponent implements OnInit {
   ngOnInit() {
     userNotifications.forEach((notification) => {
       if (notification.derivateTitle === 'global' || notification.derivateTitle === environment.title) {
-        if (moment(notification.startTime).isBefore(moment()) && moment(notification.endTime).isAfter(moment())) {
+        if (dayjs(notification.startTime).isBefore(dayjs()) && dayjs(notification.endTime).isAfter(dayjs())) {
           this.localUserNotifications.push(notification);
         }
       }

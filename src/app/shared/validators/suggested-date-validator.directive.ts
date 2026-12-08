@@ -2,8 +2,8 @@ import { Directive, forwardRef, LOCALE_ID, inject } from '@angular/core';
 import { AbstractControl, NG_VALIDATORS, Validator, ValidatorFn } from '@angular/forms';
 import { ValidatorUtils } from './validator-utils';
 import { DateTimeGeneratorService } from '../services/generators';
-import moment from 'moment';
-import { MomentUtils } from '../utils';
+import { Dayjs } from 'dayjs';
+import { DateUtils } from '../utils';
 import { SuggestedDatesFormConstants } from '../../create-suggested-dates/suggested-dates-form-constants';
 
 export function suggestedDateValidator(
@@ -26,16 +26,16 @@ export function suggestedDateValidator(
       return null;
     }
 
-    let startTime: moment.Moment;
+    let startTime: Dayjs;
     try {
-      startTime = MomentUtils.parseMomentTimeFromString(startTimeControl.value, localeId);
+      startTime = DateUtils.parseTimeFromString(startTimeControl.value, localeId);
     } catch (e) {
       startTime = null;
     }
 
-    let endTime: moment.Moment;
+    let endTime: Dayjs;
     try {
-      endTime = MomentUtils.parseMomentTimeFromString(endTimeControl.value, localeId);
+      endTime = DateUtils.parseTimeFromString(endTimeControl.value, localeId);
     } catch (e) {
       endTime = null;
     }
@@ -44,27 +44,27 @@ export function suggestedDateValidator(
       return { endTimeEnteredButNoStartTimeEntered: { valid: false } };
     }
 
-    let startDate: moment.Moment;
+    let startDate: Dayjs;
     try {
       startDate = ValidatorUtils.parseDateValue(startDateControl, localeId);
     } catch (e) {
       startDate = null;
     }
 
-    let endDate: moment.Moment;
+    let endDate: Dayjs;
     try {
       endDate = ValidatorUtils.parseDateValue(endDateControl, localeId);
     } catch (e) {
       endDate = null;
     }
 
-    const startDateTime: moment.Moment = MomentUtils.concatDateTime(startDate, startTime);
-    const endDateTime: moment.Moment = MomentUtils.concatDateTime(
+    const startDateTime: Dayjs = DateUtils.concatDateTime(startDate, startTime);
+    const endDateTime: Dayjs = DateUtils.concatDateTime(
       endDate === null ? startDate : endDate,
       endTime === null ? startTime : endTime
     );
 
-    const now: moment.Moment = dateTimeGenerator.now();
+    const now: Dayjs = dateTimeGenerator.now();
     const isStartDateTimeSameDayOrSameOrAfterCurrentDateTime =
       startTime !== null
         ? startDateTime.isSameOrAfter(now)

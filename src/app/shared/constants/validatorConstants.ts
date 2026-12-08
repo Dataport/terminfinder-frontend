@@ -20,8 +20,8 @@ export class ValidatorConstants {
   public static readonly MIN_NUMBER_SUGGESTED_DATES = 1;
   public static readonly MAX_NUMBER_SUGGESTED_DATES = 100;
   public static readonly MAX_LENGTH_DATE_DESCRIPTION = 100;
-  public static readonly MOMENT_FORMAT_DATE = 'YYYY-MM-DD';
-  public static readonly MOMENT_FORMAT_DATE_VARIATIONS = [
+  public static readonly FORMAT_DATE = 'YYYY-MM-DD';
+  public static readonly FORMAT_DATE_VARIATIONS = [
     'YYYY-MM-DD',
     'DD.MM.YYYY',
     'DD.MM.YY',
@@ -32,7 +32,7 @@ export class ValidatorConstants {
     'D.M.YYYY',
     'D.M.YY'
   ];
-  public static readonly MOMENT_FORMAT_TIME = 'HH:mm';
+  public static readonly FORMAT_TIME = 'HH:mm';
 
   /**
    * valid chars for passwords

@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:83a129e7-8e17-44c1-8ff2-57a8cc5cc13c",
+  "serialNumber": "urn:uuid:1027c940-0817-40c3-a086-6349088baded",
   "metadata": {
-    "timestamp": "2026-12-01T07:23:53.709Z",
+    "timestamp": "2026-12-08T10:35:42.284Z",
     "tools": {
       "components": [
         {
@@ -854,58 +854,6 @@
     },
     {
       "type": "library",
-      "name": "core",
-      "group": "@popperjs",
-      "version": "2.11.8",
-      "bom-ref": "terminfinder@0.0.0|@popperjs/core@2.11.8",
-      "author": "Federico Zivolo",
-      "description": "Tooltip and Popover Positioning Engine",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40popperjs/core@2.11.8",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/popperjs/popper-core.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/popperjs/popper-core#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/popperjs/popper-core/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
-          "type": "distribution",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "3f5b2dd1a92c0ab9fdb06661a7c18c63006742c6ef016b19017e38a1734dbcb1c6a8039ca15c668d98a886cb7043b4aa2a76d1e3b6a474d8beba57960fcfa0e8"
-            }
-          ],
-          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/@popperjs/core"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "name": "bootstrap",
       "version": "5.3.9",
       "bom-ref": "terminfinder@0.0.0|bootstrap@5.3.9",
@@ -1008,11 +956,11 @@
     },
     {
       "type": "library",
-      "name": "core-js",
-      "version": "3.51.0",
-      "bom-ref": "terminfinder@0.0.0|core-js@3.51.0",
-      "author": "Denis Pushkarev",
-      "description": "Standard library",
+      "name": "dayjs",
+      "version": "1.11.21",
+      "bom-ref": "terminfinder@0.0.0|dayjs@1.11.21",
+      "author": "iamkun",
+      "description": "2KB immutable date time library alternative to Moment.js with the same modern API ",
       "licenses": [
         {
           "license": {
@@ -1021,30 +969,30 @@
           }
         }
       ],
-      "purl": "pkg:npm/core-js@3.51.0",
+      "purl": "pkg:npm/dayjs@1.11.21",
       "externalReferences": [
         {
-          "url": "git+https://github.com/zloirock/core-js.git#packages/core-js",
+          "url": "git+https://github.com/iamkun/dayjs.git",
           "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+          "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://core-js.io",
+          "url": "https://day.js.org",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/zloirock/core-js/issues",
+          "url": "https://github.com/iamkun/dayjs/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/core-js/-/core-js-3.51.0.tgz",
+          "url": "https://registry.npmjs.org/dayjs/-/dayjs-1.11.21.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "edb0cac7fe639b9331cec5f173dde0e99dbee19b2e4ff31d76b7d19930c9340916b1858753c115344b018881169cc00c08732645f5048e4ba8de378d04e20747"
+              "content": "f7c213f8739a8408ac89bcffca329bcee381c1872327b0422cfcc04721e2c84066473e1f6ad17e28f26ccc41d7b06623506db7e1a1ff70e8d6d70c136ca51994"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1052,12 +1000,8 @@
       ],
       "properties": [
         {
-          "name": "cdx:npm:package:constraint:engine:node",
-          "value": "*"
-        },
-        {
           "name": "cdx:npm:package:path",
-          "value": "node_modules/core-js"
+          "value": "node_modules/dayjs"
         }
       ]
     },
@@ -1107,60 +1051,6 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/dompurify"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "moment",
-      "version": "2.31.0",
-      "bom-ref": "terminfinder@0.0.0|moment@2.31.0",
-      "description": "Parse, validate, manipulate, and display dates",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/moment@2.31.0",
-      "externalReferences": [
-        {
-          "url": "git+https://github.com/moment/moment.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://momentjs.com",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        },
-        {
-          "url": "https://github.com/moment/moment/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "https://registry.npmjs.org/moment/-/moment-2.31.0.tgz",
-          "type": "distribution",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "d1a70e4df32258e85e612e1ea166fcd3260c6ff24bbd5bfd4876ecd8f7a1683cdf506d01c3ce7948aca4d082939cf19ae7e5366e68b75baf25d7eb062d7fe9bf"
-            }
-          ],
-          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:constraint:engine:node",
-          "value": "*"
-        },
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/moment"
         }
       ]
     },
@@ -2075,11 +1965,12 @@
     },
     {
       "type": "library",
-      "name": "dayjs",
-      "version": "1.11.21",
-      "bom-ref": "terminfinder@0.0.0|dayjs@1.11.21",
-      "author": "iamkun",
-      "description": "2KB immutable date time library alternative to Moment.js with the same modern API ",
+      "name": "core",
+      "group": "@popperjs",
+      "version": "2.11.8",
+      "bom-ref": "terminfinder@0.0.0|@popperjs/core@2.11.8",
+      "author": "Federico Zivolo",
+      "description": "Tooltip and Popover Positioning Engine",
       "licenses": [
         {
           "license": {
@@ -2088,30 +1979,30 @@
           }
         }
       ],
-      "purl": "pkg:npm/dayjs@1.11.21",
+      "purl": "pkg:npm/%40popperjs/core@2.11.8",
       "externalReferences": [
         {
-          "url": "git+https://github.com/iamkun/dayjs.git",
+          "url": "git+https://github.com/popperjs/popper-core.git",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://day.js.org",
+          "url": "https://github.com/popperjs/popper-core#readme",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         },
         {
-          "url": "https://github.com/iamkun/dayjs/issues",
+          "url": "https://github.com/popperjs/popper-core/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/dayjs/-/dayjs-1.11.21.tgz",
+          "url": "https://registry.npmjs.org/@popperjs/core/-/core-2.11.8.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "f7c213f8739a8408ac89bcffca329bcee381c1872327b0422cfcc04721e2c84066473e1f6ad17e28f26ccc41d7b06623506db7e1a1ff70e8d6d70c136ca51994"
+              "content": "3f5b2dd1a92c0ab9fdb06661a7c18c63006742c6ef016b19017e38a1734dbcb1c6a8039ca15c668d98a886cb7043b4aa2a76d1e3b6a474d8beba57960fcfa0e8"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2120,7 +2011,7 @@
       "properties": [
         {
           "name": "cdx:npm:package:path",
-          "value": "node_modules/dayjs"
+          "value": "node_modules/@popperjs/core"
         }
       ]
     },
@@ -5861,12 +5752,10 @@
         "terminfinder@0.0.0|@ng-bootstrap/ng-bootstrap@20.0.0",
         "terminfinder@0.0.0|@ngx-translate/core@18.1.0",
         "terminfinder@0.0.0|@ngx-translate/http-loader@18.1.0",
-        "terminfinder@0.0.0|@popperjs/core@2.11.8",
         "terminfinder@0.0.0|bootstrap@5.3.9",
         "terminfinder@0.0.0|calendar-link@2.11.2",
-        "terminfinder@0.0.0|core-js@3.51.0",
+        "terminfinder@0.0.0|dayjs@1.11.21",
         "terminfinder@0.0.0|dompurify@3.5.0",
-        "terminfinder@0.0.0|moment@2.31.0",
         "terminfinder@0.0.0|ngx-clipboard@16.0.0",
         "terminfinder@0.0.0|ngx-toastr@19.1.0",
         "terminfinder@0.0.0|rxjs@7.8.2",
@@ -5992,9 +5881,6 @@
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@popperjs/core@2.11.8"
-    },
-    {
       "ref": "terminfinder@0.0.0|bootstrap@5.3.9",
       "dependsOn": [
         "terminfinder@0.0.0|@popperjs/core@2.11.8"
@@ -6007,16 +5893,13 @@
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|core-js@3.51.0"
+      "ref": "terminfinder@0.0.0|dayjs@1.11.21"
     },
     {
       "ref": "terminfinder@0.0.0|dompurify@3.5.0",
       "dependsOn": [
         "terminfinder@0.0.0|@types/trusted-types@2.0.7"
       ]
-    },
-    {
-      "ref": "terminfinder@0.0.0|moment@2.31.0"
     },
     {
       "ref": "terminfinder@0.0.0|ngx-clipboard@16.0.0",
@@ -6154,7 +6037,7 @@
       "ref": "terminfinder@0.0.0|yargs@18.0.0|emoji-regex@10.6.0"
     },
     {
-      "ref": "terminfinder@0.0.0|dayjs@1.11.21"
+      "ref": "terminfinder@0.0.0|@popperjs/core@2.11.8"
     },
     {
       "ref": "terminfinder@0.0.0|@types/trusted-types@2.0.7"

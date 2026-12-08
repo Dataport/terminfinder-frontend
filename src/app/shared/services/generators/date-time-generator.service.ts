@@ -1,12 +1,12 @@
 import { Injectable } from '@angular/core';
-import moment from 'moment';
+import dayjs, { Dayjs } from '../../utils/dayjs';
 
 @Injectable()
 export class DateTimeGeneratorService {
   /** Create the current date time
-   * @return {moment.Moment} current date time
+   * @return {Dayjs} current date time
    */
-  public now(): moment.Moment {
-    return moment();
+  public now(): Dayjs {
+    return dayjs();
   }
 }

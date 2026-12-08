@@ -1,6 +1,6 @@
 import { Directive, forwardRef, LOCALE_ID, inject } from '@angular/core';
 import { NG_VALIDATORS, UntypedFormControl, Validator, ValidatorFn } from '@angular/forms';
-import { MomentUtils, NullableUtils } from '../utils';
+import { DateUtils, NullableUtils } from '../utils';
 
 export function timeValidator(localeId: string): ValidatorFn {
   return (control: UntypedFormControl) => {
@@ -8,7 +8,7 @@ export function timeValidator(localeId: string): ValidatorFn {
 
     if (isValid) {
       try {
-        isValid = MomentUtils.parseMomentTimeFromString(control.value, localeId).isValid();
+        isValid = DateUtils.parseTimeFromString(control.value, localeId).isValid();
       } catch (e) {
         isValid = false;
       }

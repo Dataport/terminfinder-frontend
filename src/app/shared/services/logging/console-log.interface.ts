@@ -2,9 +2,9 @@ import { LogLevel } from './logLevel';
 
 export interface ConsoleLogOptionsInterface {
   /**
-   * Specify the date time format for logging (s. https://momentjs.com/)
+   * Specify the date time format for logging (s. https://day.js.org/docs/en/display/format)
    */
-  readonly momentDateTimeFormat?: string;
+  readonly dateTimeFormat?: string;
   /**
    * Specify the threshold for log messages.
    * The order is: TRACE, DEBUG, LOG, INFO, WARN, ERROR.

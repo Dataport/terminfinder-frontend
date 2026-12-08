@@ -113,7 +113,7 @@ fs.readFile('./src/environments/environment.ts.tmpl', 'utf8', function (err, dat
     .replace('@VERSION@', reformat(process.env.VERSION ? process.env.VERSION : packageJson.version))
     .replace(
       '@CONSOLE_LOGGING_OPTIONS@',
-      `{momentDateTimeFormat: 'YYYY-MM-DD HH:mm:ss.SSS', logLevelThreshold: LogLevel.WARN}`
+      `{dateTimeFormat: 'YYYY-MM-DD HH:mm:ss.SSS', logLevelThreshold: LogLevel.WARN}`
     )
     .replace('@BUILD_DATE@', reformat(new Date().toISOString()))
     .replace('@SURVEY_LINK_ADMIN@', reformat(process.env.SURVEY_LINK_ADMIN ? process.env.SURVEY_LINK_ADMIN : undefined))

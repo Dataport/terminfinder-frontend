@@ -3,7 +3,7 @@ import { registerLocaleData } from '@angular/common';
 import localeGerman from '@angular/common/locales/de';
 import localeEnglish from '@angular/common/locales/en';
 import { environment } from '../../../../environments/environment';
-import moment from 'moment/moment';
+import dayjs from '../../utils/dayjs';
 import { TranslateService } from '@ngx-translate/core';
 import { LocalStorageService } from '../data-service/local-storage.service';
 import { NullableUtils } from '../../utils';
@@ -97,7 +97,7 @@ export class LocaleService {
       this.localStorageService.set('language', this._locale.languageCode);
     }
 
-    moment.locale(this._locale.languageCode);
+    dayjs.locale(this.getIsoLanguageCode());
     document.querySelector('html')?.setAttribute('lang', this.getIsoLanguageCode());
 
     this.translateService.use(this.getLanguageCodeWithAddressing());

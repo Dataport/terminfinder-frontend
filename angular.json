@@ -22,7 +22,7 @@
           "options": {
             "allowedCommonJsDependencies": [
               "buffer",
-              "moment"
+              "dayjs"
             ],
             "outputPath": {
               "base": "dist"

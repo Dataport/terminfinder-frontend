@@ -10,7 +10,7 @@ import { invalidNameValidator } from '../shared/validators/invalid-name.directiv
 import { ValidatorConstants } from '../shared/constants/validatorConstants';
 import { environment } from '../../environments/environment';
 import { UserNotification, userNotifications } from '../../userNotifications';
-import moment from 'moment';
+import dayjs from '../shared/utils/dayjs';
 import { TranslateService, TranslatePipe } from '@ngx-translate/core';
 import { AdIconsComponent } from '../shared/components/ad-icons/ad-icons.component';
 import { TosComponent } from '../shared/components/tos/tos.component';
@@ -57,7 +57,7 @@ export class HomeComponent implements OnInit {
   ngOnInit() {
     userNotifications.forEach((notification) => {
       if (notification.derivateTitle === 'global' || notification.derivateTitle === environment.title) {
-        if (moment(notification.startTime).isBefore(moment()) && moment(notification.endTime).isAfter(moment())) {
+        if (dayjs(notification.startTime).isBefore(dayjs()) && dayjs(notification.endTime).isAfter(dayjs())) {
           this.localUserNotifications.push(notification);
         }
       }

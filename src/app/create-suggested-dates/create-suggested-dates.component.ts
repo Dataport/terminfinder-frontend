@@ -23,8 +23,8 @@ import { suggestedDateValidator } from '../shared/validators/suggested-date-vali
 import { SuggestedDatesFormConstants } from './suggested-dates-form-constants';
 import { Appointment, SuggestedDate, SuggestedDateCopyMode } from '../shared/models';
 import { ValidatorUtils } from '../shared/validators/validator-utils';
-import moment from 'moment';
-import { MomentUtils, NullableUtils } from '../shared/utils';
+import { Dayjs } from 'dayjs';
+import { DateUtils, NullableUtils } from '../shared/utils';
 import { ApiConstants } from '../shared/constants/apiConstants';
 import { RouteTitleService } from '../shared/services/route-title.service';
 import { StepperComponent } from '../shared/components/stepper/stepper.component';
@@ -109,22 +109,18 @@ export class CreateSuggestedDatesComponent implements OnInit {
   minDate: string;
   maxDate: string;
 
-  constructor() {
-    moment.locale(this.localeId);
-  }
-
-  private static formatDate(value: moment.Moment): string | null {
+  private static formatDate(value: Dayjs): string | null {
     if (NullableUtils.isObjectNullOrUndefined(value)) {
       return null;
     }
-    return value.format(ApiConstants.MOMENT_FORMAT_DATE_TIME);
+    return value.format(ApiConstants.FORMAT_DATE_TIME);
   }
 
-  private static formatDateTime(value: moment.Moment): string | null {
+  private static formatDateTime(value: Dayjs): string | null {
     if (NullableUtils.isObjectNullOrUndefined(value)) {
       return null;
     }
-    return value.format(ApiConstants.MOMENT_FORMAT_DATE_TIME);
+    return value.format(ApiConstants.FORMAT_DATE_TIME);
   }
 
   ngOnInit(): void {
@@ -145,9 +141,9 @@ export class CreateSuggestedDatesComponent implements OnInit {
       }
     }
 
-    const now: moment.Moment = new DateTimeGeneratorService().now();
-    this.minDate = now.format(ValidatorConstants.MOMENT_FORMAT_DATE);
-    this.maxDate = now.add(5, 'years').format(ValidatorConstants.MOMENT_FORMAT_DATE);
+    const now: Dayjs = new DateTimeGeneratorService().now();
+    this.minDate = now.format(ValidatorConstants.FORMAT_DATE);
+    this.maxDate = now.add(5, 'years').format(ValidatorConstants.FORMAT_DATE);
 
     this.getSuggestedDatesFromForm().valueChanges.subscribe(() => {
       this.getSuggestedDatesFromForm().controls.forEach((group) =>
@@ -410,7 +406,7 @@ export class CreateSuggestedDatesComponent implements OnInit {
 
   private addOneDay(value: string): string | null {
     const parsed = this.parseDateFromString(value);
-    return parsed === null ? null : parsed.add(1, 'day').format(ValidatorConstants.MOMENT_FORMAT_DATE);
+    return parsed === null ? null : parsed.add(1, 'day').format(ValidatorConstants.FORMAT_DATE);
   }
 
   // The new start is the old end. The new end is the old end plus the old duration.
@@ -436,11 +432,9 @@ export class CreateSuggestedDatesComponent implements OnInit {
       return null;
     }
 
-    const newEnd = end.clone().add(end.diff(start, 'minutes'), 'minutes');
+    const newEnd = end.add(end.diff(start, 'minutes'), 'minutes');
 
-    return newEnd.isSame(end, 'day')
-      ? { start: endTime, end: newEnd.format(ValidatorConstants.MOMENT_FORMAT_TIME) }
-      : null;
+    return newEnd.isSame(end, 'day') ? { start: endTime, end: newEnd.format(ValidatorConstants.FORMAT_TIME) } : null;
   }
 
   public onSubmit(): void {
@@ -506,27 +500,25 @@ export class CreateSuggestedDatesComponent implements OnInit {
     const hasVotingsValue: boolean = suggestedDateSubmitted ? suggestedDate.hasVotings : false;
     const startDateValue: string =
       suggestedDateSubmitted && !NullableUtils.isObjectNullOrUndefined(suggestedDate.startDate)
-        ? ValidatorUtils.parseMomentFromIsoString(suggestedDate.startDate, this.localeId).format(
-            ValidatorConstants.MOMENT_FORMAT_DATE
+        ? ValidatorUtils.parseFromIsoString(suggestedDate.startDate, this.localeId).format(
+            ValidatorConstants.FORMAT_DATE
           )
         : null;
     const endDateValue: string =
       suggestedDateSubmitted && !NullableUtils.isObjectNullOrUndefined(suggestedDate.endDate)
-        ? ValidatorUtils.parseMomentFromIsoString(suggestedDate.endDate, this.localeId).format(
-            ValidatorConstants.MOMENT_FORMAT_DATE
-          )
+        ? ValidatorUtils.parseFromIsoString(suggestedDate.endDate, this.localeId).format(ValidatorConstants.FORMAT_DATE)
         : null;
     const startTimeValue: string =
       suggestedDateSubmitted && !NullableUtils.isObjectNullOrUndefined(suggestedDate.startTime)
-        ? ValidatorUtils.serializeTimeFromMoment(
-            ValidatorUtils.parseMomentFromIsoString(suggestedDate.startTime, this.localeId),
+        ? ValidatorUtils.serializeTime(
+            ValidatorUtils.parseFromIsoString(suggestedDate.startTime, this.localeId),
             this.localeId
           )
         : null;
     const endTimeValue: string =
       suggestedDateSubmitted && !NullableUtils.isObjectNullOrUndefined(suggestedDate.endTime)
-        ? ValidatorUtils.serializeTimeFromMoment(
-            ValidatorUtils.parseMomentFromIsoString(suggestedDate.endTime, this.localeId),
+        ? ValidatorUtils.serializeTime(
+            ValidatorUtils.parseFromIsoString(suggestedDate.endTime, this.localeId),
             this.localeId
           )
         : null;
@@ -608,7 +600,7 @@ export class CreateSuggestedDatesComponent implements OnInit {
     const itemToAdd: SuggestedDate = new SuggestedDate();
 
     itemToAdd.suggestedDateId = this.getSuggestedDateIdControlValue(index);
-    const startDate: moment.Moment = this.parseDateFromString(this.getSuggestedDateStartDateControlValue(index));
+    const startDate: Dayjs = this.parseDateFromString(this.getSuggestedDateStartDateControlValue(index));
     itemToAdd.startDate = this.createSerializedDateFromString(this.getSuggestedDateStartDateControlValue(index));
     itemToAdd.startTime = !NullableUtils.isStringNullOrEmpty(this.getSuggestedStartTimeControlValue(index))
       ? this.createSerializedDateTimeFromString(startDate, this.getSuggestedStartTimeControlValue(index))
@@ -616,44 +608,44 @@ export class CreateSuggestedDatesComponent implements OnInit {
     const endDateAsString: string = this.getShowSuggestedDateEndDateOnDifferentDayFormValue(index)
       ? this.getSuggestedDateEndDateControlValue(index)
       : null;
-    const endDate: moment.Moment = this.parseDateFromString(endDateAsString);
+    const endDate: Dayjs = this.parseDateFromString(endDateAsString);
     const endTimeAsString: string = this.getShowSuggestedDateEndDateOnDifferentDayFormValue(index)
       ? this.getEndTimeOfSuggestedEndDateByIndex(index).value
       : this.getEndTimeOfSuggestedStartDateByIndex(index).value;
     itemToAdd.endDate = CreateSuggestedDatesComponent.formatDate(endDate);
     itemToAdd.endTime = !NullableUtils.isStringNullOrEmpty(endTimeAsString)
-      ? this.createSerializedDateTimeFromString(endDate === null ? startDate : endDate, endTimeAsString)
+      ? this.createSerializedDateTimeFromString(endDate ?? startDate, endTimeAsString)
       : null;
     itemToAdd.description = this.getDescriptionByIndex(index).value;
     return itemToAdd;
   }
 
   private createSerializedDateFromString(value: string): string | null {
-    const parsedDate: moment.Moment = this.parseDateFromString(value);
+    const parsedDate: Dayjs = this.parseDateFromString(value);
     return CreateSuggestedDatesComponent.formatDate(parsedDate);
   }
 
-  private createSerializedDateTimeFromString(parsedDate: moment.Moment, value: string): string | null {
-    const parsedTime: moment.Moment = this.parseTimeFromString(value);
-    const parsedDateTime: moment.Moment = MomentUtils.concatDateTime(parsedDate, parsedTime);
+  private createSerializedDateTimeFromString(parsedDate: Dayjs, value: string): string | null {
+    const parsedTime: Dayjs = this.parseTimeFromString(value);
+    const parsedDateTime: Dayjs = DateUtils.concatDateTime(parsedDate, parsedTime);
     return CreateSuggestedDatesComponent.formatDateTime(parsedDateTime);
   }
 
-  private parseDateFromString(value: string): moment.Moment | null {
+  private parseDateFromString(value: string): Dayjs | null {
     if (NullableUtils.isStringNullOrEmpty(value)) {
       return null;
     }
     try {
-      return MomentUtils.parseMomentDateFromString(value, this.localeId);
+      return DateUtils.parseDateFromString(value, this.localeId);
     } catch (e) {
       return null;
     }
   }
 
-  private parseTimeFromString(value: string): moment.Moment | null {
+  private parseTimeFromString(value: string): Dayjs | null {
     if (NullableUtils.isStringNullOrEmpty(value)) {
       return null;
     }
-    return MomentUtils.parseMomentTimeFromString(value, this.localeId);
+    return DateUtils.parseTimeFromString(value, this.localeId);
   }
 }

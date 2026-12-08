@@ -9,7 +9,7 @@ import {
 } from '../../models/api-data-v1-dto';
 import { Appointment, Participant, SuggestedDate, Voting, VotingStatusType } from '../../models';
 import { NullableUtils } from '../../utils';
-import moment from 'moment';
+import dayjs, { Dayjs } from '../../utils/dayjs';
 import { ApiConstants } from '../../constants/apiConstants';
 import { AppointmentStatusType } from '../../models/appointmentStatusType';
 
@@ -75,26 +75,23 @@ export class ModelTransformerService {
     if (NullableUtils.isObjectNullOrUndefined(suggestedDate)) {
       return null;
     }
-    // convert date/time strings to moment values
-    const startMoment = ModelTransformerService.createMomentFromDateAndTime(
-      suggestedDate.startDate,
-      suggestedDate.startTime
-    );
-    const endMoment = NullableUtils.isObjectNullOrUndefined(suggestedDate.endDate)
-      ? ModelTransformerService.createMomentFromDateAndTime(suggestedDate.startDate, suggestedDate.endTime)
-      : ModelTransformerService.createMomentFromDateAndTime(suggestedDate.endDate, suggestedDate.endTime);
+    // convert date/time strings to dayjs values
+    const start = ModelTransformerService.createFromDateAndTime(suggestedDate.startDate, suggestedDate.startTime);
+    const end = NullableUtils.isObjectNullOrUndefined(suggestedDate.endDate)
+      ? ModelTransformerService.createFromDateAndTime(suggestedDate.startDate, suggestedDate.endTime)
+      : ModelTransformerService.createFromDateAndTime(suggestedDate.endDate, suggestedDate.endTime);
     const setEndDate =
       !NullableUtils.isObjectNullOrUndefined(suggestedDate.endDate) ||
       !NullableUtils.isObjectNullOrUndefined(suggestedDate.endTime);
     return {
       suggestedDateId: suggestedDate.suggestedDateId,
-      startDate: startMoment.format(ApiConstants.MOMENT_FORMAT_DATE),
+      startDate: start.format(ApiConstants.FORMAT_DATE),
       startTime: !NullableUtils.isObjectNullOrUndefined(suggestedDate.startTime)
-        ? startMoment.format(ApiConstants.MOMENT_FORMAT_TIME)
+        ? start.format(ApiConstants.FORMAT_TIME)
         : null,
-      endDate: setEndDate ? endMoment.format(ApiConstants.MOMENT_FORMAT_DATE) : null,
+      endDate: setEndDate ? end.format(ApiConstants.FORMAT_DATE) : null,
       endTime: !NullableUtils.isObjectNullOrUndefined(suggestedDate.endTime)
-        ? endMoment.format(ApiConstants.MOMENT_FORMAT_TIME)
+        ? end.format(ApiConstants.FORMAT_TIME)
         : null,
       description: !NullableUtils.isStringNullOrWhitespace(suggestedDate.description) ? suggestedDate.description : null
     } as ApiSuggestedDate;
@@ -262,28 +259,25 @@ export class ModelTransformerService {
     if (NullableUtils.isObjectNullOrUndefined(suggestedDate)) {
       return null;
     }
-    const startMoment = ModelTransformerService.createMomentFromApiDateAndTime(
-      suggestedDate.startDate,
-      suggestedDate.startTime
-    );
-    const endMoment = !NullableUtils.isObjectNullOrUndefined(suggestedDate.endDate)
-      ? ModelTransformerService.createMomentFromApiDateAndTime(suggestedDate.endDate, suggestedDate.endTime)
-      : ModelTransformerService.createMomentFromApiDateAndTime(suggestedDate.startDate, suggestedDate.endTime);
-    const startDateDifferentFromEndDate = !endMoment.local().isSame(startMoment.local(), 'day');
+    const start = ModelTransformerService.createFromApiDateAndTime(suggestedDate.startDate, suggestedDate.startTime);
+    const end = !NullableUtils.isObjectNullOrUndefined(suggestedDate.endDate)
+      ? ModelTransformerService.createFromApiDateAndTime(suggestedDate.endDate, suggestedDate.endTime)
+      : ModelTransformerService.createFromApiDateAndTime(suggestedDate.startDate, suggestedDate.endTime);
+    const startDateDifferentFromEndDate = !end.local().isSame(start.local(), 'day');
     return {
       suggestedDateId: suggestedDate.suggestedDateId,
       hasVotings: suggestedDate.hasVotings,
       startDate: !NullableUtils.isObjectNullOrUndefined(suggestedDate.startDate)
-        ? startMoment.local().format(ApiConstants.MOMENT_FORMAT_DATE)
+        ? start.local().format(ApiConstants.FORMAT_DATE)
         : null,
-      startTime: !NullableUtils.isObjectNullOrUndefined(suggestedDate.startTime) ? startMoment.local().format() : null,
+      startTime: !NullableUtils.isObjectNullOrUndefined(suggestedDate.startTime) ? start.local().format() : null,
       endDate:
         (!NullableUtils.isObjectNullOrUndefined(suggestedDate.endDate) ||
           !NullableUtils.isObjectNullOrUndefined(suggestedDate.endTime)) &&
         startDateDifferentFromEndDate
-          ? endMoment.local().format(ApiConstants.MOMENT_FORMAT_DATE)
+          ? end.local().format(ApiConstants.FORMAT_DATE)
           : null,
-      endTime: !NullableUtils.isObjectNullOrUndefined(suggestedDate.endTime) ? endMoment.local().format() : null,
+      endTime: !NullableUtils.isObjectNullOrUndefined(suggestedDate.endTime) ? end.local().format() : null,
       description: !NullableUtils.isStringNullOrWhitespace(suggestedDate.description) ? suggestedDate.description : null
     } as ApiSuggestedDate;
   }
@@ -392,11 +386,11 @@ export class ModelTransformerService {
   }
 
   /**
-   * Takes api date and (optional) time string to create a moment object.
+   * Takes api date and (optional) time string to create a dayjs object.
    * @param date date to parse
    * @param time optional time to parse
    */
-  private static createMomentFromApiDateAndTime(date: string, time: string): moment.Moment {
+  private static createFromApiDateAndTime(date: string, time: string): Dayjs {
     if (NullableUtils.isObjectNullOrUndefined(date)) {
       return null;
     }
@@ -405,26 +399,34 @@ export class ModelTransformerService {
     if (NullableUtils.isObjectNullOrUndefined(time)) {
       time = '12:00:00+00:00';
     }
-    const dateTime = `${date}T${time}`;
-    return moment.utc(dateTime, ApiConstants.MOMENT_FORMAT_DATE_TIME);
+    return dayjs.utc(`${date}T${time}`);
   }
 
   /**
-   * Takes date and (optional) time string to create a moment object.
+   * Takes date and (optional) time string to create a dayjs object.
    * @param date date to parse
    * @param time optional time to parse
    */
-  private static createMomentFromDateAndTime(date: string, time: string): moment.Moment {
+  private static createFromDateAndTime(date: string, time: string): Dayjs {
     if (NullableUtils.isObjectNullOrUndefined(date)) {
       return null;
     }
+    const localDate = dayjs(date, ApiConstants.FORMAT_DATE);
     // FIXME workaround for dates without times. If we took 00:00 here different user timezones would result in different dates.
     // Example: 01/01/2020 00:00+01 would lead to 12/31/2019 in UTC which is not desired when the user only submits a date.
-    const timeMoment = NullableUtils.isObjectNullOrUndefined(time)
-      ? moment('12:00', 'HH:MM')
-      : moment(time, ApiConstants.MOMENT_FORMAT_DATE_TIME);
-    const dateMoment = moment(date, ApiConstants.MOMENT_FORMAT_DATE);
-    const dateTime = `${dateMoment.format(ApiConstants.MOMENT_FORMAT_DATE)}T${timeMoment.format(ApiConstants.MOMENT_FORMAT_TIME)}`;
-    return moment.utc(dateTime, ApiConstants.MOMENT_FORMAT_DATE_TIME);
+    if (NullableUtils.isObjectNullOrUndefined(time)) {
+      return dayjs.utc(`${localDate.format(ApiConstants.FORMAT_DATE)}T12:00:00`);
+    }
+    const localTime = dayjs(time);
+    return dayjs(
+      new Date(
+        localDate.year(),
+        localDate.month(),
+        localDate.date(),
+        localTime.hour(),
+        localTime.minute(),
+        localTime.second()
+      )
+    ).utc();
   }
 }

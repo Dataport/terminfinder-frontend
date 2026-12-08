@@ -387,6 +387,7 @@ export class ModelTransformerService {
 
   /**
    * Takes api date and (optional) time string to create a dayjs object.
+   * A date without time is a plain calendar date and is therefore not converted between time zones.
    * @param date date to parse
    * @param time optional time to parse
    */
@@ -394,16 +395,15 @@ export class ModelTransformerService {
     if (NullableUtils.isObjectNullOrUndefined(date)) {
       return null;
     }
-    // FIXME workaround for dates without times. If we took 00:00 here different user timezones would result in different dates.
-    // Example: 01/01/2020 00:00+01 would lead to 12/31/2019 in UTC which is not desired when the user only submits a date.
     if (NullableUtils.isObjectNullOrUndefined(time)) {
-      time = '12:00:00+00:00';
+      return dayjs(date, ApiConstants.FORMAT_DATE);
     }
     return dayjs.utc(`${date}T${time}`);
   }
 
   /**
    * Takes date and (optional) time string to create a dayjs object.
+   * A date without time is a plain calendar date and is therefore not converted between time zones.
    * @param date date to parse
    * @param time optional time to parse
    */
@@ -412,10 +412,8 @@ export class ModelTransformerService {
       return null;
     }
     const localDate = dayjs(date, ApiConstants.FORMAT_DATE);
-    // FIXME workaround for dates without times. If we took 00:00 here different user timezones would result in different dates.
-    // Example: 01/01/2020 00:00+01 would lead to 12/31/2019 in UTC which is not desired when the user only submits a date.
     if (NullableUtils.isObjectNullOrUndefined(time)) {
-      return dayjs.utc(`${localDate.format(ApiConstants.FORMAT_DATE)}T12:00:00`);
+      return localDate;
     }
     const localTime = dayjs(time);
     return dayjs(

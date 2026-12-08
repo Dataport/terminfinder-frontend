@@ -118,6 +118,23 @@ describe('ModelTransformerService', () => {
       });
     });
 
+    it('keeps an end date without time when the start has a time', () => {
+      const start = new Date(2026, 11, 7, 10, 0);
+
+      expect(
+        transform({
+          startDate: serializeDate('2026-12-07'),
+          startTime: serializeDateTime('2026-12-07', '10:00'),
+          endDate: serializeDate('2026-12-09')
+        })
+      ).toMatchObject({
+        startDate: utcDate(start),
+        startTime: utcTime(start),
+        endDate: '2026-12-09',
+        endTime: null
+      });
+    });
+
     it('returns null for null', () => {
       expect(ModelTransformerService.transformSuggestedDateToApiSuggestedDate(null)).toBeNull();
     });
@@ -180,6 +197,19 @@ describe('ModelTransformerService', () => {
         startTime: localDateTime(start),
         endDate: localDate(end),
         endTime: localDateTime(end)
+      });
+    });
+
+    it('keeps an end date without time when the start has a time', () => {
+      const start = new Date('2026-12-07T10:00:00.000+00:00');
+
+      expect(
+        transform({ startDate: '2026-12-07', startTime: '10:00:00.000+00:00', endDate: '2026-12-09' })
+      ).toMatchObject({
+        startDate: localDate(start),
+        startTime: localDateTime(start),
+        endDate: '2026-12-09',
+        endTime: null
       });
     });
 

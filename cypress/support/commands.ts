@@ -5,6 +5,9 @@ import values from '../fixtures/values.json';
 
 dayjs.extend(utc);
 
+// Visual regression runs expose a fixed date so typed dates stay stable across runs
+const now = () => dayjs(Cypress.expose('fixedNow') ?? undefined);
+
 const getBaseHref = (url = '') => {
   return Cypress.expose('baseHref') + url.replace('customerId', Cypress.expose('customerId'));
 };
@@ -44,8 +47,8 @@ function moveToSelectDatesView() {
 function moveToSettingsView() {
   moveToSelectDatesView();
 
-  cy.get('[data-cy=startDateInput]').type(dayjs().add(1, 'd').format('YYYY-MM-DD'));
-  cy.get('[data-cy=startDateInput]').should('have.value', dayjs().add(1, 'd').format('YYYY-MM-DD'));
+  cy.get('[data-cy=startDateInput]').type(now().add(1, 'd').format('YYYY-MM-DD'));
+  cy.get('[data-cy=startDateInput]').should('have.value', now().add(1, 'd').format('YYYY-MM-DD'));
 
   cy.get('[data-cy=addTimesButton]').click();
 
@@ -53,8 +56,8 @@ function moveToSettingsView() {
 
   cy.get('[data-cy=endAtOtherDayButton]').click();
 
-  cy.get('[data-cy=endDateInput]').type(dayjs().add(2, 'd').format('YYYY-MM-DD'));
-  cy.get('[data-cy=endDateInput]').should('have.value', dayjs().add(2, 'd').format('YYYY-MM-DD'));
+  cy.get('[data-cy=endDateInput]').type(now().add(2, 'd').format('YYYY-MM-DD'));
+  cy.get('[data-cy=endDateInput]').should('have.value', now().add(2, 'd').format('YYYY-MM-DD'));
 
   cy.get('[data-cy=endTimeInputSecondColumn]').type('12:00');
 

@@ -1,5 +1,6 @@
 import { defineConfig } from 'cypress';
 import { configureVisualRegression } from 'cypress-visual-regression';
+import { sharedExpose } from './cypress.shared';
 
 export default defineConfig({
   screenshotOnRunFailure: true,
@@ -9,6 +10,7 @@ export default defineConfig({
     specPattern: 'cypress/visual/**/*.cy.ts',
     supportFile: 'cypress/support/visual.ts',
     expose: {
+      ...sharedExpose,
       visualRegressionType: 'regression',
       visualRegressionBaseDirectory: 'cypress/snapshots/base',
       visualRegressionDiffDirectory: 'cypress/snapshots/diff',

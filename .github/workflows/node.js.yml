@@ -67,6 +67,12 @@ jobs:
           name: cypress-screenshots-${{ matrix.browser }}
           path: cypress/screenshots
 
+  visual:
+    permissions:
+      contents: read
+      actions: write
+    uses: ./.github/workflows/visual-regression.yml
+
   prettier:
     permissions:
       contents: read

@@ -19,6 +19,9 @@
       },
       "signLanguage": {
         "buttonLabel": "Gebärdensprache"
+      },
+      "userGuide": {
+        "buttonLabel": "Benutzerleitfaden"
       }
     }
   },
@@ -314,6 +317,118 @@
       "0": "Ein Produkt von",
       "1": "und dem",
       "sh": "Land Schleswig-Holstein"
+    }
+  },
+  "userGuide": {
+    "header": "Benutzerleitfaden",
+    "intro": "Dieser Leitfaden erklärt Schritt für Schritt, wie du mit dem Terminfinder eine Termin-Umfrage erstellst, beantwortest und verwaltest.",
+    "toc": "Inhalt",
+    "backToTheFuture": "Zurück",
+    "sections": {
+      "create": {
+        "header": "Eine Umfrage erstellen",
+        "steps": {
+          "home": {
+            "header": "Eine Umfrage starten",
+            "content": "Auf der Startseite kannst du mit der Erstellung einer Umfrage beginnen. Lege im ersten Schritt einen aussagekräftigen Titel für die Umfrage fest.\nStimme im zweiten Schritt den Nutzungsbedingungen und der Datenschutzerklärung zu. Daraufhin wird die Schaltfläche <strong>Umfrage erstellen</strong> farbig hinterlegt und aktiviert. Mit einem Klick darauf beginnst du mit der weiteren Erstellung der Umfrage.\nMit einem Klick auf das E-Mail-Symbol kannst du eine Mail an die verantwortliche Stelle hinter dem Terminfinder senden, zum Beispiel für Nachfragen. Das Impressum und unsere Barrierefreiheitserklärung findest du am unteren Bildrand."
+          },
+          "details": {
+            "header": "Daten für Umfrage eingeben",
+            "content": "Auf den nun folgenden Seiten kannst du weitere Informationen über die Umfrage eingeben. Diese Informationen sind verpflichtend oder optional.\nHier sind nur die Felder <strong>Titel der Umfrage</strong> und <strong>Dein Name</strong> verpflichtend, um zum nächsten Schritt der Terminplanung zu gelangen.\nOptional kannst du einen Ort und eine Beschreibung für die Umfrage angeben. Der Ort kann zum Beispiel der Veranstaltungsort oder ein Link zu einem Videokonferenzsystem sein. Im Beschreibungsfeld kannst du weitere Informationen zum Termin hinterlegen, zum Beispiel eine Agenda oder Informationen zu den beteiligten Personenkreisen.\nWenn alles eingetragen ist, klicke auf <strong>Weiter zur Terminauswahl</strong>, um im nächsten Schritt die Termine auszuwählen."
+          },
+          "dates": {
+            "header": "Terminauswahl",
+            "content": "Auf dieser Seite kannst du die Terminoptionen für die Terminabfrage hinzufügen. Dafür stehen verschiedene Terminkonstellationen zur Verfügung:\n1. Terminoptionen, die nur ein Termindatum enthalten\n2. Terminoptionen aus einem Termindatum, einer Start- und einer Endzeit\n3. Terminoptionen, die über mehrere Tage geplant sein können\n4. Terminoptionen, die über mehrere Tage geplant sein können und zusätzlich einschränkende Terminuhrzeiten haben",
+            "blocks": {
+              "dateOnly": "<strong>Nur Termindatum.</strong> Wenn die zur Abstimmung stehenden Termine nur ein Datum, aber keine spezifische Uhrzeit benötigen, fülle nur das Startdatum aus. Die Uhrzeit kannst du freilassen.",
+              "times": "<strong>Termindatum mit Start- und Endzeit.</strong> Mit einem Klick auf <strong>Zeiten hinzufügen</strong> kannst du zusätzlich zum ausgewählten Datum eine Start- und Endzeit für den Termin festlegen.",
+              "multiDay": "<strong>Termindatum über mehrere Tage.</strong> Du kannst auch einen Termin zur Abstimmung geben, der über mehrere Tage läuft. Klicke dazu auf <strong>Ende an einem anderen Tag</strong>. Hier hast du zwei Möglichkeiten, die sich analog zu den oben genannten Terminarten gestalten. Du kannst Termine über mehrere Tage ohne spezifische Start- und Endzeiten erstellen.",
+              "multiDayTimes": "Oder du legst für Termine über mehrere Tage spezifische Start- und Endzeiten fest.",
+              "multiple": "<strong>Mehrere Termindaten angeben.</strong> Um mehr als einen Termin zu erstellen, klicke auf <strong>Weiteres Datum hinzufügen</strong>. Bei jedem weiteren Termin kannst du wiederum eines der oben erklärten Formate einsetzen und die Terminformate miteinander kombinieren. Mit dem roten Kreuz im Kopf einer Termineingabe entfernst du sie wieder. Eine Umfrage kann bis zu 100 Termineingaben enthalten. Wie du Termineingaben schnell kopierst, liest du im nächsten Abschnitt.\n\nZu jeder Termineingabe kannst du eine optionale Beschreibung angeben. Klicke anschließend auf <strong>Weiter</strong>."
+            }
+          },
+          "copy": {
+            "header": "Termine kopieren",
+            "content": "Sind sich mehrere Termineingaben ähnlich, musst du nicht alles neu eingeben. Die Schaltfläche <strong>Werte kopieren</strong> mit den Kopieroptionen gibt es nur an der <strong>letzten</strong> Termineingabe. Sie dient als Vorlage. Die Kopie erscheint darunter als neue Termineingabe:\n• <strong>Alles kopieren</strong>: Die Kopie hat dasselbe Datum und dieselbe Uhrzeit.\n• <strong>Nur Datum</strong>: Die Kopie hat dasselbe Datum, die Uhrzeit bleibt leer.\n• <strong>Zeitraum verschieben</strong>: Die neue Termineingabe beginnt, wenn die vorherige endet. Aus 10 bis 11 Uhr wird 11 bis 12 Uhr. Dafür braucht die Vorlage Start- und Endzeit am selben Tag.\n• <strong>Nächster Tag, gleiche Uhrzeit</strong>: Die Kopie hat dieselbe Uhrzeit, aber einen Tag später.\nDer Terminfinder kopiert die Beschreibung einer Termineingabe nie. Du kannst nur kopieren, wenn die letzte Termineingabe vollständig und gültig ausgefüllt ist und es weniger als 100 Termineingaben gibt. Mit mehreren Klicks hintereinander erzeugst du zum Beispiel schnell eine Terminreihe."
+          },
+          "settings": {
+            "header": "Passwort einrichten",
+            "content": "In diesem Schritt kannst du für die Terminumfrage ein optionales Passwort vergeben. Wähle dazu das Kästchen für den Passwortschutz aus und gib das Passwort zweimal ein. Wenn ein Passwort vergeben wurde, muss jede Person, die auf die Umfrage zugreifen will, das Passwort vor dem Zugriff eingeben.\nSoll kein Passwort vergeben werden, rufst du mit einem Klick auf <strong>Weiter</strong> den letzten Punkt zur Erstellung der Umfrage auf.\nDas Passwort muss der folgenden Richtlinie entsprechen:\n• mindestens 8 Zeichen\n• mindestens eine Zahl\n• mindestens ein Großbuchstabe\n• mindestens ein Sonderzeichen\nWenn du ein Passwort vergeben hast und es der Richtlinie entspricht, kannst du auf die aktivierte Schaltfläche <strong>Weiter</strong> klicken.\n\n<strong>Wichtig:</strong> Notiere dir das Passwort. Du brauchst es zum Beantworten und zum späteren Bearbeiten der Umfrage."
+          },
+          "overview": {
+            "header": "Überprüfen der Eingaben",
+            "content": "Im letzten Schritt kannst du die Angaben für die Abstimmung noch einmal überprüfen. Die Übersicht zeigt alle Angaben, die du in den vorherigen Schritten erstellt hast. Hier siehst du auch, wann die Umfrage automatisch gelöscht wird. Unten sind alle Termine nebeneinander aufgelistet.\nFallen dir dabei Fehler auf, gelangst du mit einem Klick auf <strong>Überarbeiten</strong> wieder an den Anfang des Erstellungsprozesses und kannst dort die gewünschten Anpassungen vornehmen.\nWenn du mit deinen Einstellungen zufrieden bist, beginnst du mit einem Klick auf <strong>Umfrage starten</strong> mit der Umfrage."
+          },
+          "links": {
+            "header": "Umfragelinks benutzen",
+            "content": "Nach dem Klick auf <strong>Umfrage starten</strong> gelangst du zu folgender Ansicht:\n• Mit dem ersten Link, dem <strong>Einladungslink</strong>, lädst du Nutzer zu der Umfrage ein.\n• Über den zweiten Link, den <strong>Adminlink</strong>, führst du nachträglich Änderungen an der Umfrage durch. Gib ihn nicht weiter.\nZum Sichern der Links klicke auf <strong>Einladungslink kopieren</strong> beziehungsweise <strong>Adminlink kopieren</strong>. Der jeweilige Link landet automatisch in der Zwischenablage. Dann kannst du ihn an Terminteilnehmer versenden oder für die Bearbeitung der Terminumfrage sicher ablegen. Jeden Link kannst du auch direkt öffnen oder <strong>per E-Mail versenden</strong>.\n\n<strong>Wichtig:</strong> Beide Links gehen verloren, wenn du die Seite verlässt, ohne die Links gespeichert zu haben."
+          }
+        }
+      },
+      "participate": {
+        "header": "Umfragen beantworten",
+        "steps": {
+          "password": {
+            "header": "Passwort eingeben",
+            "content": "Ist die Umfrage passwortgeschützt, gib zuerst das Passwort ein, das du erhalten hast. Klicke dann auf <strong>An der Umfrage teilnehmen</strong>."
+          },
+          "overview": {
+            "header": "Umfrage ansehen",
+            "content": "Wenn du eine Umfrage über den Einladungslink öffnest, erscheint eine Abstimmungsseite. Auf dieser Übersicht werden der Titel der Umfrage sowie Ort und Beschreibung angezeigt. Zusätzlich gibt es eine Übersicht über die Auswahlmöglichkeiten für Termine und die Anzahl der Personen, die dem jeweiligen Termin zugestimmt haben.\nDie Übersicht ist eine Tabelle. Jede Spalte ist ein Termin, jede Zeile eine teilnehmende Person mit ihren Antworten. Hat eine Person zu einem Termin noch nichts angegeben, gilt er als <strong>unbekannt</strong>.\nUm selbst an der Umfrage teilzunehmen, klicke auf das Symbol mit der Person und dem Plus."
+          },
+          "answer": {
+            "header": "Abstimmen",
+            "content": "Nach einem Klick auf das Symbol kannst du deinen Namen eingeben und für jeden Termin den jeweiligen Status auswählen. Es gibt drei Möglichkeiten für eine Abstimmung auf den jeweiligen Termin:\n• <strong>zugesagt</strong> (grüner Haken): Zustimmung zum Termin.\n• <strong>vorbehaltlich</strong> (gelbes Fragezeichen): Unsicher, ob Zustimmung oder Ablehnung.\n• <strong>abgelehnt</strong> (rotes Kreuz): Absage zum Termin.\nUm die Terminumfrage abschließen zu können, setze den Haken zur Zustimmung zu den Nutzungsbedingungen und der Datenschutzerklärung und klicke auf <strong>Abschicken</strong>. Neben der Schaltfläche zeigt ein Zähler, für wie viele Termine du zugesagt hast.\nSollte keine der Terminoptionen passen, klicke auf <strong>Ich kann nicht teilnehmen</strong>, um direkt allen Terminen abzusagen."
+          },
+          "change": {
+            "header": "Abstimmung ändern",
+            "content": "Du kannst die Abstimmung auch nachträglich anpassen. Klicke dafür auf den blauen Stift und ändere im Anschluss die Abstimmung wie gewünscht. Im Bearbeitungsmodus entfernst du deine Teilnahme mit dem Papierkorb-Symbol.\n\n<strong>Hinweis:</strong> Es gibt keine Anmeldung. Jede Person mit dem Einladungslink kann alle Einträge ändern oder entfernen."
+          },
+          "export": {
+            "header": "Ergebnisse herunterladen",
+            "content": "Die Tabelle mit allen Abstimmungen kannst du als CSV-Datei herunterladen und zum Beispiel in Excel importieren. Jeden Termin kannst du außerdem als ICS-Datei herunterladen und in deinen Kalender importieren. Die Beschreibung des Kalendereintrags enthält, wie die Teilnehmer:innen abgestimmt haben."
+          }
+        }
+      },
+      "manage": {
+        "header": "Umfrage editieren",
+        "steps": {
+          "dashboard": {
+            "header": "Verwaltungsseite öffnen",
+            "content": "Sollten sich zum Beispiel weitere Termine oder Änderungen an bestehenden Terminen ergeben, kannst du die Umfrage über den Adminlink bearbeiten, den du nach der Erstellung erhalten hast. Ist die Umfrage passwortgeschützt, gib zuerst das Passwort ein und klicke auf <strong>Umfrage bearbeiten</strong>.\nAuf der Verwaltungsseite kann die Umfrage entweder pausiert oder angepasst werden. Sie zeigt außerdem eine Zusammenfassung der Umfrage, den Einladungslink, die Termine und das Löschdatum.\n\n<strong>Wichtig:</strong> Mit dem Adminlink kann jede Person die Umfrage ändern und pausieren. Gib ihn deshalb nur an Personen weiter, denen du dies erlauben möchtest."
+          },
+          "edit": {
+            "header": "Umfrage anpassen",
+            "content": "Mit einem Klick auf <strong>Umfrage ändern</strong> startest du den Prozess zur Editierung erneut. In diesem Schritt kannst du die Umfrage nach Bedarf anpassen, also Details, Termine und Einstellungen. In den Einstellungen kannst du auch das Passwort ändern.\nWichtig ist, dass du alle Schritte bis zum Ende durchgehen musst, um die geänderte Umfrage zu speichern. Klicke dazu im letzten Schritt auf <strong>Umfrage ändern</strong>."
+          },
+          "dates": {
+            "header": "Termine ändern",
+            "content": "Im Schritt <strong>Termine</strong> siehst du alle bestehenden Termineingaben und kannst sie ändern. Hat bereits jemand für einen Termin abgestimmt, lässt sich diese Termineingabe nicht mehr ändern. Du kannst sie nur noch entfernen. Mit dem roten Kreuz im Kopf einer Termineingabe entfernst du sie. Mit <strong>Weiteres Datum hinzufügen</strong> fügst du neue Termineingaben hinzu, auch <strong>Werte kopieren</strong> steht zur Verfügung (siehe \"Termine kopieren\")."
+          },
+          "pause": {
+            "header": "Umfrage pausieren/fortsetzen",
+            "content": "Terminumfragen können pausiert werden, sodass Teilnehmer keine Abstimmungen mehr tätigen können. Die Lesemöglichkeiten sind hiervon nicht eingeschränkt. Klicke dazu auf <strong>Umfrage pausieren</strong>. Mit <strong>Umfrage fortsetzen</strong> hebst du die Pause jederzeit wieder auf. Teilnehmende sehen bei einer pausierten Umfrage einen Hinweis."
+          }
+        }
+      },
+      "deletion": {
+        "header": "Umfrage löschen",
+        "steps": {
+          "auto": {
+            "header": "Automatische Löschung",
+            "content": "Terminumfragen können manuell nicht gelöscht werden. Die Löschung der Umfrage erfolgt automatisch eine Woche nach Ablauf des letzten Termins."
+          }
+        }
+      },
+      "general": {
+        "header": "Weitere Funktionen",
+        "steps": {
+          "navigation": {
+            "header": "Kopfzeile",
+            "content": "In der Kopfzeile findest du:\n• <strong>Gebärdensprache</strong>: Informationen in Gebärdensprache.\n• <strong>Leichte Sprache</strong>: Informationen in Leichter Sprache.\n• <strong>Benutzerleitfaden</strong>: diese Seite.\n• Die Sprachauswahl <strong>Deutsch</strong> / <strong>English</strong>."
+          }
+        }
+      }
     }
   }
 }

@@ -34,6 +34,18 @@
           </a>
         </li>
         <li>
+          <a
+            class="rounded-circle p-1"
+            routerLink="/user-guide"
+            data-id="userGuideNav"
+            data-cy="userGuideNav"
+            title="{{ 'header.navItems.userGuide.buttonLabel' | translate }}"
+          >
+            <span class="sr-only">{{ 'header.navItems.userGuide.buttonLabel' | translate }}</span>
+            <img aria-hidden="true" alt="" ngSrc="assets/user-guide.svg" width="24" height="24" />
+          </a>
+        </li>
+        <li>
           <app-combobox
             [label]="'lang.languageSelect' | translate"
             [callback]="this.localeService.changeLanguage.bind(this.localeService)"

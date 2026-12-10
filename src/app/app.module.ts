@@ -33,6 +33,7 @@ import { PrivacyComponent } from './juristic/privacy/privacy.component';
 import { TermsOfServiceComponent } from './juristic/terms-of-service/terms-of-service.component';
 import { PlainLanguageComponent } from './plain-language/plain-language.component';
 import { SignLanguageComponent } from './sign-language/sign-language.component';
+import { UserGuideComponent } from './user-guide/user-guide.component';
 
 export const appRoutes: Routes = [
   { path: 'home', component: HomeComponent, title: environment.title },
@@ -149,6 +150,7 @@ export const appRoutes: Routes = [
   { path: 'termsOfService', component: TermsOfServiceComponent, canDeactivate: [CanDeactivateGuard] },
   { path: 'plain-language', component: PlainLanguageComponent, canDeactivate: [CanDeactivateGuard] },
   { path: 'sign-language', component: SignLanguageComponent, canDeactivate: [CanDeactivateGuard] },
+  { path: 'user-guide', component: UserGuideComponent, canDeactivate: [CanDeactivateGuard] },
   { path: 'bom', component: BomComponent },
   { path: '', redirectTo: '/home', pathMatch: 'full' },
   { path: '**', redirectTo: '/home' }

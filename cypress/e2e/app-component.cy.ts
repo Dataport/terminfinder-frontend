@@ -5,6 +5,18 @@ context('app-component', () => {
     cy.moveToHomeView();
   });
 
+  describe('User guide', () => {
+    it('Opens user guide from header and navigates back', () => {
+      cy.get('[data-cy=userGuideNav]').click();
+      cy.url().should('include', '/#/user-guide');
+
+      cy.get('[data-cy=userGuideHeadline]');
+
+      cy.get('[data-cy=backBtn]').click();
+      cy.url().should('include', '/#/home');
+    });
+  });
+
   describe('Language dropdown works', () => {
     it('Has main components', () => {
       cy.get('[data-cy=languageDropdown]').contains('Deutsch').click();

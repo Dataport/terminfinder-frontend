@@ -3,15 +3,15 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:13803be4-1c07-47c1-ab62-8d12712623ec",
+  "serialNumber": "urn:uuid:849bcb09-700e-4672-9dc5-b37ff58ecc14",
   "metadata": {
-    "timestamp": "2026-12-09T11:14:09.285Z",
+    "timestamp": "2026-12-10T11:16:32.624Z",
     "tools": {
       "components": [
         {
           "type": "application",
           "name": "npm",
-          "version": "11.20.0"
+          "version": "11.21.3"
         },
         {
           "type": "application",
@@ -146,8 +146,8 @@
       "type": "library",
       "name": "architect",
       "group": "@angular-devkit",
-      "version": "0.2102.31",
-      "bom-ref": "terminfinder@0.0.0|@angular-devkit/architect@0.2102.31",
+      "version": "0.2102.32",
+      "bom-ref": "terminfinder@0.0.0|@angular-devkit/architect@0.2102.32",
       "author": "Angular Authors",
       "description": "Angular Build Facade",
       "licenses": [
@@ -158,7 +158,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular-devkit/architect@0.2102.31",
+      "purl": "pkg:npm/%40angular-devkit/architect@0.2102.32",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular-cli.git",
@@ -176,12 +176,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular-devkit/architect/-/architect-0.2102.31.tgz",
+          "url": "https://registry.npmjs.org/@angular-devkit/architect/-/architect-0.2102.32.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "04181ef975380861c109fd418565a1492f4c8cb09188299581695547c8a7b1b3eab727c7a6c3f396c37c56a1c54f27497ae708684df0a5f87ac5090bc6ae5f38"
+              "content": "1e709374ed459b5f3c1fbcf3abc9057e30b0777dd8a2033766727077ec8961a69d463e6620f53ca9fe5dceefa78416ae77899335930de4681b5eed1be4960bf4"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -224,8 +224,8 @@
       "type": "library",
       "name": "animations",
       "group": "@angular",
-      "version": "21.2.26",
-      "bom-ref": "terminfinder@0.0.0|@angular/animations@21.2.26",
+      "version": "21.2.27",
+      "bom-ref": "terminfinder@0.0.0|@angular/animations@21.2.27",
       "author": "angular",
       "description": "Angular - animations integration with web-animations",
       "licenses": [
@@ -236,7 +236,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular/animations@21.2.26",
+      "purl": "pkg:npm/%40angular/animations@21.2.27",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular.git#packages/animations",
@@ -254,12 +254,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular/animations/-/animations-21.2.26.tgz",
+          "url": "https://registry.npmjs.org/@angular/animations/-/animations-21.2.27.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "e1a1349f3ea77eadd80c64c5695c1f1bcfc90e839441c03160bc5015778a1a43fa647eff0c0afae2fb300ead9cb435d3892cba1ef22bc2821e3a0d67371b8c32"
+              "content": "2be06062dd552a5773b5dc5d3b0bfcca42212b5b9c8ccae5939ac59b25ab02dceeb662ca0baaf469b1731e48446c8f8f4e6284b353471c7182c2650dde930bbd"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -294,8 +294,8 @@
       "type": "library",
       "name": "common",
       "group": "@angular",
-      "version": "21.2.26",
-      "bom-ref": "terminfinder@0.0.0|@angular/common@21.2.26",
+      "version": "21.2.27",
+      "bom-ref": "terminfinder@0.0.0|@angular/common@21.2.27",
       "author": "angular",
       "description": "Angular - commonly needed directives and services",
       "licenses": [
@@ -306,7 +306,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular/common@21.2.26",
+      "purl": "pkg:npm/%40angular/common@21.2.27",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular.git#packages/common",
@@ -324,12 +324,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular/common/-/common-21.2.26.tgz",
+          "url": "https://registry.npmjs.org/@angular/common/-/common-21.2.27.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "da59cd7489881da793998a96fa510a794f6f3dab8d2f3f0d80cd8ca19b3b915f43f827cf322f74179570460d2ad7a27f522292f2e89821899479aa28db0bb83e"
+              "content": "83a12c8b08652e55dd45e0a3e25b20a9a0ccb692526cf9b54e58d37414a0cebc1b7a326bfb79dbb2add1c385d3e463bb90b3e6f010dbd304c8ed601cd14626d0"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -364,8 +364,8 @@
       "type": "library",
       "name": "compiler",
       "group": "@angular",
-      "version": "21.2.26",
-      "bom-ref": "terminfinder@0.0.0|@angular/compiler@21.2.26",
+      "version": "21.2.27",
+      "bom-ref": "terminfinder@0.0.0|@angular/compiler@21.2.27",
       "author": "angular",
       "description": "Angular - the compiler library",
       "licenses": [
@@ -376,7 +376,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular/compiler@21.2.26",
+      "purl": "pkg:npm/%40angular/compiler@21.2.27",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular.git#packages/compiler",
@@ -394,12 +394,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular/compiler/-/compiler-21.2.26.tgz",
+          "url": "https://registry.npmjs.org/@angular/compiler/-/compiler-21.2.27.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "6b0ad98dbf289384c4f3bd51542bd590f7ceeb7be65b4c21aac957435b39b12173958a180c6c50ce755ba743e80e2614f90a68c4c2b9d0b79cfc9da5d3ed1f8f"
+              "content": "01f280844ac92e4fcc17a7b46c87a18f6c6ed6be6b4362bca3217aff7bada11b1be07a3acab2f14468736131c395ee6b0d98bc5a31bcd8b318aeb61a5d3cb5ac"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -434,8 +434,8 @@
       "type": "library",
       "name": "core",
       "group": "@angular",
-      "version": "21.2.26",
-      "bom-ref": "terminfinder@0.0.0|@angular/core@21.2.26",
+      "version": "21.2.27",
+      "bom-ref": "terminfinder@0.0.0|@angular/core@21.2.27",
       "author": "angular",
       "description": "Angular - the core framework",
       "licenses": [
@@ -446,7 +446,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular/core@21.2.26",
+      "purl": "pkg:npm/%40angular/core@21.2.27",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular.git#packages/core",
@@ -464,12 +464,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular/core/-/core-21.2.26.tgz",
+          "url": "https://registry.npmjs.org/@angular/core/-/core-21.2.27.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "11700b0271d1861063f560187a7779208a45969a8fabe1ccdceac7c41896350a2ac4e7c52a79912861112e55f71440d2cd642dfa265c647a5ddb9ebd5e8d2930"
+              "content": "04b04917bf0b39c1ba1e9e217f615122a3dae4c370431e5bbb3a186736dd08e943d5508f658836297c3246d7f1c9d154601e54112d7e4fcdb2bb0cbc28078fd6"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -504,8 +504,8 @@
       "type": "library",
       "name": "forms",
       "group": "@angular",
-      "version": "21.2.26",
-      "bom-ref": "terminfinder@0.0.0|@angular/forms@21.2.26",
+      "version": "21.2.27",
+      "bom-ref": "terminfinder@0.0.0|@angular/forms@21.2.27",
       "author": "angular",
       "description": "Angular - directives and services for creating forms",
       "licenses": [
@@ -516,7 +516,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular/forms@21.2.26",
+      "purl": "pkg:npm/%40angular/forms@21.2.27",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular.git#packages/forms",
@@ -534,12 +534,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular/forms/-/forms-21.2.26.tgz",
+          "url": "https://registry.npmjs.org/@angular/forms/-/forms-21.2.27.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "16743c2d0bb99623b969f61a09e473d133095bcda88845a8f61ee0fcaaef8c2b200875bd918eee2c57375b1142a69572725d2464b26d617a6b92444825f32c6f"
+              "content": "e96ba3c301d1f4a1191a9d1e532bff1573f6129d37203445f20ea7a4beb43a68b1e6f60cf84519158248bce8430ee0adcbde4d96edd029ec765c660ac198a718"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -574,8 +574,8 @@
       "type": "library",
       "name": "localize",
       "group": "@angular",
-      "version": "21.2.26",
-      "bom-ref": "terminfinder@0.0.0|@angular/localize@21.2.26",
+      "version": "21.2.27",
+      "bom-ref": "terminfinder@0.0.0|@angular/localize@21.2.27",
       "author": "angular",
       "description": "Angular - library for localizing messages",
       "licenses": [
@@ -586,7 +586,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular/localize@21.2.26",
+      "purl": "pkg:npm/%40angular/localize@21.2.27",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular.git",
@@ -604,12 +604,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular/localize/-/localize-21.2.26.tgz",
+          "url": "https://registry.npmjs.org/@angular/localize/-/localize-21.2.27.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "707c11cf7699ce29d6c8291647ebbb6ead075b7b5fda4272bd83d4b0fd82f5940c163b3930c332c3c0e6e355a17ce32eb19460053575dcc027d7e1d306b6d301"
+              "content": "9537be96ae0d0b77e2504df7e4ae48bbcc9d2d61f95130573ea8ddb01a1de44405009c5c02361a1eb27908f4c653788848b8741d7c8c65410810d6ab6a1dcc24"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -644,8 +644,8 @@
       "type": "library",
       "name": "platform-browser-dynamic",
       "group": "@angular",
-      "version": "21.2.26",
-      "bom-ref": "terminfinder@0.0.0|@angular/platform-browser-dynamic@21.2.26",
+      "version": "21.2.27",
+      "bom-ref": "terminfinder@0.0.0|@angular/platform-browser-dynamic@21.2.27",
       "author": "angular",
       "description": "Angular - library for using Angular in a web browser with JIT compilation",
       "licenses": [
@@ -656,7 +656,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular/platform-browser-dynamic@21.2.26",
+      "purl": "pkg:npm/%40angular/platform-browser-dynamic@21.2.27",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular.git#packages/platform-browser-dynamic",
@@ -674,12 +674,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular/platform-browser-dynamic/-/platform-browser-dynamic-21.2.26.tgz",
+          "url": "https://registry.npmjs.org/@angular/platform-browser-dynamic/-/platform-browser-dynamic-21.2.27.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "6103af65b3d967926ebc28e4fb9282336deaaeaf777ed3ee17c35f18dbd20d4965e135f94e728669695d37dde797d4fbea84daf7ccb53dc4495ab08788d7beb5"
+              "content": "9b51382412490fab46994c5c65d5cd9ceae59bd5430bf07b0a80a67b0718d9028189b7ff0b950820d945fd14f43f18b88dc6e2ef9cbce6d26bfbbc294b3ca9fe"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -714,8 +714,8 @@
       "type": "library",
       "name": "platform-browser",
       "group": "@angular",
-      "version": "21.2.26",
-      "bom-ref": "terminfinder@0.0.0|@angular/platform-browser@21.2.26",
+      "version": "21.2.27",
+      "bom-ref": "terminfinder@0.0.0|@angular/platform-browser@21.2.27",
       "author": "angular",
       "description": "Angular - library for using Angular in a web browser",
       "licenses": [
@@ -726,7 +726,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular/platform-browser@21.2.26",
+      "purl": "pkg:npm/%40angular/platform-browser@21.2.27",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular.git#packages/platform-browser",
@@ -744,12 +744,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular/platform-browser/-/platform-browser-21.2.26.tgz",
+          "url": "https://registry.npmjs.org/@angular/platform-browser/-/platform-browser-21.2.27.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "d3224de45657f3c4aa7409ec9990b9134306a644321b80978dd58ddf04d7def14cb277adbe6f4cab264a6a5c4d1677ae71757428badbf284666b949a9f71e67a"
+              "content": "4aa648d77cd0e1e5ab6d12b96ae8615d707094e0ca6770767bbb5260811614014c75b5b3eb361994ef1f45363a7ae47000db56b30e58f48526fa6193037c6839"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -784,8 +784,8 @@
       "type": "library",
       "name": "router",
       "group": "@angular",
-      "version": "21.2.26",
-      "bom-ref": "terminfinder@0.0.0|@angular/router@21.2.26",
+      "version": "21.2.27",
+      "bom-ref": "terminfinder@0.0.0|@angular/router@21.2.27",
       "author": "angular",
       "description": "Angular - the routing library",
       "licenses": [
@@ -796,7 +796,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular/router@21.2.26",
+      "purl": "pkg:npm/%40angular/router@21.2.27",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular.git#packages/router",
@@ -814,12 +814,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular/router/-/router-21.2.26.tgz",
+          "url": "https://registry.npmjs.org/@angular/router/-/router-21.2.27.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "192692556d72e92c4a540b1eb33173cd1121c519c56d5b63138c3769c429060d528e029f945ac9f3b535be1dfd19a8127e2f27d0df2cb30759ca6e231f17adf7"
+              "content": "49b09cb79814b10d49be16772ec16c214cc09fc049697301d4a4f1b1d4bf550f1bede35fbefffe6b5e28b1ffaade2406bbee7af10ee5b35f4cfc08babc6873ff"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1566,8 +1566,8 @@
       "type": "library",
       "name": "core",
       "group": "@angular-devkit",
-      "version": "21.2.31",
-      "bom-ref": "terminfinder@0.0.0|@angular-devkit/core@21.2.31",
+      "version": "21.2.32",
+      "bom-ref": "terminfinder@0.0.0|@angular-devkit/core@21.2.32",
       "author": "Angular Authors",
       "description": "Angular DevKit - Core Utility Library",
       "licenses": [
@@ -1578,7 +1578,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular-devkit/core@21.2.31",
+      "purl": "pkg:npm/%40angular-devkit/core@21.2.32",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular-cli.git",
@@ -1596,12 +1596,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular-devkit/core/-/core-21.2.31.tgz",
+          "url": "https://registry.npmjs.org/@angular-devkit/core/-/core-21.2.32.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "103bff8cb72f319288f1db3b759d83289724ee84a12252bda589dd52d0557f97184be7cec8672fd17e5504bc7597d256e3bdf63f544200fffb2efd193b2aef2d"
+              "content": "a9c034a917a6ec6f226781fb4f6a508b35a9d04db42333fddec8bb24f97e1645431e0598f9d47ba3c43a05b4c370ef0eca3a2f1742c0247b6306953aa17af1f8"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1775,8 +1775,8 @@
       "type": "library",
       "name": "compiler-cli",
       "group": "@angular",
-      "version": "21.2.26",
-      "bom-ref": "terminfinder@0.0.0|@angular/compiler-cli@21.2.26",
+      "version": "21.2.27",
+      "bom-ref": "terminfinder@0.0.0|@angular/compiler-cli@21.2.27",
       "description": "Angular - the compiler CLI for Node.js",
       "licenses": [
         {
@@ -1786,7 +1786,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular/compiler-cli@21.2.26",
+      "purl": "pkg:npm/%40angular/compiler-cli@21.2.27",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular.git#packages/compiler-cli",
@@ -1804,12 +1804,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular/compiler-cli/-/compiler-cli-21.2.26.tgz",
+          "url": "https://registry.npmjs.org/@angular/compiler-cli/-/compiler-cli-21.2.27.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "5bf4bdb4898983d22a1109a43f5c8f6362c3e03ebfdae48cbe0d9e1d9b9383ccceab762b87324836508aa51cbfc29f685ac2b194329e7fab5d74c0e235adf61f"
+              "content": "cc3477aa834e1d7030d8ad3d282078464f37b234832c7d8feffabf5af4fd063b37fe23fd8462d9e2a9477178df0de70f7711998c5b130edea94fbc6ca1bd7b05"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2236,8 +2236,8 @@
     {
       "type": "library",
       "name": "yargs",
-      "version": "18.0.0",
-      "bom-ref": "terminfinder@0.0.0|yargs@18.0.0",
+      "version": "18.2.0",
+      "bom-ref": "terminfinder@0.0.0|yargs@18.2.0",
       "description": "yargs the modern, pirate-themed, successor to optimist.",
       "licenses": [
         {
@@ -2247,7 +2247,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/yargs@18.0.0",
+      "purl": "pkg:npm/yargs@18.2.0",
       "externalReferences": [
         {
           "url": "git+https://github.com/yargs/yargs.git",
@@ -2265,12 +2265,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/yargs/-/yargs-18.0.0.tgz",
+          "url": "https://registry.npmjs.org/yargs/-/yargs-18.2.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "e1412a75cd916061d973b0e8caa92baa2967de9f57d83655c5a19bc219f6a62eccad16a029a39c20a7bc2f73b161c6e15cb80b1544b7cc062e4232814209ae36"
+              "content": "f4ea4a38b79aa0d15e704a7b3fa8986f3cdeff90aa5a81fb37748cb3feb2d571789ccbc532ca44199cc9eae162f4c990c17872cea62848428ededbc0dd9fe8db"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2290,8 +2290,8 @@
         {
           "type": "library",
           "name": "string-width",
-          "version": "7.2.0",
-          "bom-ref": "terminfinder@0.0.0|yargs@18.0.0|string-width@7.2.0",
+          "version": "8.3.0",
+          "bom-ref": "terminfinder@0.0.0|yargs@18.2.0|string-width@8.3.0",
           "author": "Sindre Sorhus",
           "description": "Get the visual width of a string - the number of columns required to display it",
           "licenses": [
@@ -2302,7 +2302,7 @@
               }
             }
           ],
-          "purl": "pkg:npm/string-width@7.2.0",
+          "purl": "pkg:npm/string-width@8.3.0",
           "externalReferences": [
             {
               "url": "git+https://github.com/sindresorhus/string-width.git",
@@ -2320,12 +2320,12 @@
               "comment": "as detected from PackageJson property \"bugs.url\""
             },
             {
-              "url": "https://registry.npmjs.org/string-width/-/string-width-7.2.0.tgz",
+              "url": "https://registry.npmjs.org/string-width/-/string-width-8.3.0.tgz",
               "type": "distribution",
               "hashes": [
                 {
                   "alg": "SHA-512",
-                  "content": "b6c693224296f5be0df80123f92540f96849cd5effccc85c4aeefc98b2964a4edc5cc3921ec04a15652cd1f5b0abc4322b73202414115fa19b8b89186ddbc691"
+                  "content": "65b9993342428a140df757569f1a22a53d8a384c87a84c9f4575328ee4615bc6ffc67a8f0e8ab88161150294d56bd75bdb037c9a6a229201416e387bd7e70679"
                 }
               ],
               "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2334,7 +2334,7 @@
           "properties": [
             {
               "name": "cdx:npm:package:constraint:engine:node",
-              "value": ">=18"
+              "value": ">=20"
             },
             {
               "name": "cdx:npm:package:path",
@@ -2348,71 +2348,6 @@
                   "name": "file: license",
                   "text": {
                     "content": "TUlUIExpY2Vuc2UKCkNvcHlyaWdodCAoYykgU2luZHJlIFNvcmh1cyA8c2luZHJlc29yaHVzQGdtYWlsLmNvbT4gKGh0dHBzOi8vc2luZHJlc29yaHVzLmNvbSkKClBlcm1pc3Npb24gaXMgaGVyZWJ5IGdyYW50ZWQsIGZyZWUgb2YgY2hhcmdlLCB0byBhbnkgcGVyc29uIG9idGFpbmluZyBhIGNvcHkgb2YgdGhpcyBzb2Z0d2FyZSBhbmQgYXNzb2NpYXRlZCBkb2N1bWVudGF0aW9uIGZpbGVzICh0aGUgIlNvZnR3YXJlIiksIHRvIGRlYWwgaW4gdGhlIFNvZnR3YXJlIHdpdGhvdXQgcmVzdHJpY3Rpb24sIGluY2x1ZGluZyB3aXRob3V0IGxpbWl0YXRpb24gdGhlIHJpZ2h0cyB0byB1c2UsIGNvcHksIG1vZGlmeSwgbWVyZ2UsIHB1Ymxpc2gsIGRpc3RyaWJ1dGUsIHN1YmxpY2Vuc2UsIGFuZC9vciBzZWxsIGNvcGllcyBvZiB0aGUgU29mdHdhcmUsIGFuZCB0byBwZXJtaXQgcGVyc29ucyB0byB3aG9tIHRoZSBTb2Z0d2FyZSBpcyBmdXJuaXNoZWQgdG8gZG8gc28sIHN1YmplY3QgdG8gdGhlIGZvbGxvd2luZyBjb25kaXRpb25zOgoKVGhlIGFib3ZlIGNvcHlyaWdodCBub3RpY2UgYW5kIHRoaXMgcGVybWlzc2lvbiBub3RpY2Ugc2hhbGwgYmUgaW5jbHVkZWQgaW4gYWxsIGNvcGllcyBvciBzdWJzdGFudGlhbCBwb3J0aW9ucyBvZiB0aGUgU29mdHdhcmUuCgpUSEUgU09GVFdBUkUgSVMgUFJPVklERUQgIkFTIElTIiwgV0lUSE9VVCBXQVJSQU5UWSBPRiBBTlkgS0lORCwgRVhQUkVTUyBPUiBJTVBMSUVELCBJTkNMVURJTkcgQlVUIE5PVCBMSU1JVEVEIFRPIFRIRSBXQVJSQU5USUVTIE9GIE1FUkNIQU5UQUJJTElUWSwgRklUTkVTUyBGT1IgQSBQQVJUSUNVTEFSIFBVUlBPU0UgQU5EIE5PTklORlJJTkdFTUVOVC4gSU4gTk8gRVZFTlQgU0hBTEwgVEhFIEFVVEhPUlMgT1IgQ09QWVJJR0hUIEhPTERFUlMgQkUgTElBQkxFIEZPUiBBTlkgQ0xBSU0sIERBTUFHRVMgT1IgT1RIRVIgTElBQklMSVRZLCBXSEVUSEVSIElOIEFOIEFDVElPTiBPRiBDT05UUkFDVCwgVE9SVCBPUiBPVEhFUldJU0UsIEFSSVNJTkcgRlJPTSwgT1VUIE9GIE9SIElOIENPTk5FQ1RJT04gV0lUSCBUSEUgU09GVFdBUkUgT1IgVEhFIFVTRSBPUiBPVEhFUiBERUFMSU5HUyBJTiBUSEUgU09GVFdBUkUuCg==",
-                    "contentType": "text/plain",
-                    "encoding": "base64"
-                  }
-                }
-              }
-            ]
-          }
-        },
-        {
-          "type": "library",
-          "name": "emoji-regex",
-          "version": "10.6.0",
-          "bom-ref": "terminfinder@0.0.0|yargs@18.0.0|emoji-regex@10.6.0",
-          "author": "Mathias Bynens",
-          "description": "A regular expression to match all Emoji-only symbols as per the Unicode Standard.",
-          "licenses": [
-            {
-              "license": {
-                "id": "MIT",
-                "acknowledgement": "declared"
-              }
-            }
-          ],
-          "purl": "pkg:npm/emoji-regex@10.6.0",
-          "externalReferences": [
-            {
-              "url": "git+https://github.com/mathiasbynens/emoji-regex.git",
-              "type": "vcs",
-              "comment": "as detected from PackageJson property \"repository.url\""
-            },
-            {
-              "url": "https://mths.be/emoji-regex",
-              "type": "website",
-              "comment": "as detected from PackageJson property \"homepage\""
-            },
-            {
-              "url": "https://github.com/mathiasbynens/emoji-regex/issues",
-              "type": "issue-tracker",
-              "comment": "as detected from PackageJson property \"bugs.url\""
-            },
-            {
-              "url": "https://registry.npmjs.org/emoji-regex/-/emoji-regex-10.6.0.tgz",
-              "type": "distribution",
-              "hashes": [
-                {
-                  "alg": "SHA-512",
-                  "content": "b68508f38612e589b15b6d7d7ab9e2583d022153a8e3ac46282a2578d41180ecc3a2b8018b5bf80fbd7f385ce00fd18ed9418a22fd42dd2a7c0c09f4fa3e70ec"
-                }
-              ],
-              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
-            }
-          ],
-          "properties": [
-            {
-              "name": "cdx:npm:package:path",
-              "value": "node_modules/yargs/node_modules/emoji-regex"
-            }
-          ],
-          "evidence": {
-            "licenses": [
-              {
-                "license": {
-                  "name": "file: LICENSE-MIT.txt",
-                  "text": {
-                    "content": "Q29weXJpZ2h0IE1hdGhpYXMgQnluZW5zIDxodHRwczovL21hdGhpYXNieW5lbnMuYmUvPgoKUGVybWlzc2lvbiBpcyBoZXJlYnkgZ3JhbnRlZCwgZnJlZSBvZiBjaGFyZ2UsIHRvIGFueSBwZXJzb24gb2J0YWluaW5nCmEgY29weSBvZiB0aGlzIHNvZnR3YXJlIGFuZCBhc3NvY2lhdGVkIGRvY3VtZW50YXRpb24gZmlsZXMgKHRoZQoiU29mdHdhcmUiKSwgdG8gZGVhbCBpbiB0aGUgU29mdHdhcmUgd2l0aG91dCByZXN0cmljdGlvbiwgaW5jbHVkaW5nCndpdGhvdXQgbGltaXRhdGlvbiB0aGUgcmlnaHRzIHRvIHVzZSwgY29weSwgbW9kaWZ5LCBtZXJnZSwgcHVibGlzaCwKZGlzdHJpYnV0ZSwgc3VibGljZW5zZSwgYW5kL29yIHNlbGwgY29waWVzIG9mIHRoZSBTb2Z0d2FyZSwgYW5kIHRvCnBlcm1pdCBwZXJzb25zIHRvIHdob20gdGhlIFNvZnR3YXJlIGlzIGZ1cm5pc2hlZCB0byBkbyBzbywgc3ViamVjdCB0bwp0aGUgZm9sbG93aW5nIGNvbmRpdGlvbnM6CgpUaGUgYWJvdmUgY29weXJpZ2h0IG5vdGljZSBhbmQgdGhpcyBwZXJtaXNzaW9uIG5vdGljZSBzaGFsbCBiZQppbmNsdWRlZCBpbiBhbGwgY29waWVzIG9yIHN1YnN0YW50aWFsIHBvcnRpb25zIG9mIHRoZSBTb2Z0d2FyZS4KClRIRSBTT0ZUV0FSRSBJUyBQUk9WSURFRCAiQVMgSVMiLCBXSVRIT1VUIFdBUlJBTlRZIE9GIEFOWSBLSU5ELApFWFBSRVNTIE9SIElNUExJRUQsIElOQ0xVRElORyBCVVQgTk9UIExJTUlURUQgVE8gVEhFIFdBUlJBTlRJRVMgT0YKTUVSQ0hBTlRBQklMSVRZLCBGSVRORVNTIEZPUiBBIFBBUlRJQ1VMQVIgUFVSUE9TRSBBTkQKTk9OSU5GUklOR0VNRU5ULiBJTiBOTyBFVkVOVCBTSEFMTCBUSEUgQVVUSE9SUyBPUiBDT1BZUklHSFQgSE9MREVSUyBCRQpMSUFCTEUgRk9SIEFOWSBDTEFJTSwgREFNQUdFUyBPUiBPVEhFUiBMSUFCSUxJVFksIFdIRVRIRVIgSU4gQU4gQUNUSU9OCk9GIENPTlRSQUNULCBUT1JUIE9SIE9USEVSV0lTRSwgQVJJU0lORyBGUk9NLCBPVVQgT0YgT1IgSU4gQ09OTkVDVElPTgpXSVRIIFRIRSBTT0ZUV0FSRSBPUiBUSEUgVVNFIE9SIE9USEVSIERFQUxJTkdTIElOIFRIRSBTT0ZUV0FSRS4K",
                     "contentType": "text/plain",
                     "encoding": "base64"
                   }
@@ -7180,16 +7115,16 @@
     {
       "ref": "terminfinder@0.0.0",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular-devkit/architect@0.2102.31",
-        "terminfinder@0.0.0|@angular/animations@21.2.26",
-        "terminfinder@0.0.0|@angular/common@21.2.26",
-        "terminfinder@0.0.0|@angular/compiler@21.2.26",
-        "terminfinder@0.0.0|@angular/core@21.2.26",
-        "terminfinder@0.0.0|@angular/forms@21.2.26",
-        "terminfinder@0.0.0|@angular/localize@21.2.26",
-        "terminfinder@0.0.0|@angular/platform-browser-dynamic@21.2.26",
-        "terminfinder@0.0.0|@angular/platform-browser@21.2.26",
-        "terminfinder@0.0.0|@angular/router@21.2.26",
+        "terminfinder@0.0.0|@angular-devkit/architect@0.2102.32",
+        "terminfinder@0.0.0|@angular/animations@21.2.27",
+        "terminfinder@0.0.0|@angular/common@21.2.27",
+        "terminfinder@0.0.0|@angular/compiler@21.2.27",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
+        "terminfinder@0.0.0|@angular/forms@21.2.27",
+        "terminfinder@0.0.0|@angular/localize@21.2.27",
+        "terminfinder@0.0.0|@angular/platform-browser-dynamic@21.2.27",
+        "terminfinder@0.0.0|@angular/platform-browser@21.2.27",
+        "terminfinder@0.0.0|@angular/router@21.2.27",
         "terminfinder@0.0.0|@ng-bootstrap/ng-bootstrap@20.0.0",
         "terminfinder@0.0.0|@ngx-translate/core@18.1.0",
         "terminfinder@0.0.0|@ngx-translate/http-loader@18.1.0",
@@ -7204,89 +7139,89 @@
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@angular-devkit/architect@0.2102.31",
+      "ref": "terminfinder@0.0.0|@angular-devkit/architect@0.2102.32",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular-devkit/core@21.2.31",
+        "terminfinder@0.0.0|@angular-devkit/core@21.2.32",
         "terminfinder@0.0.0|rxjs@7.8.2"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@angular/animations@21.2.26",
+      "ref": "terminfinder@0.0.0|@angular/animations@21.2.27",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/core@21.2.26",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@angular/common@21.2.26",
+      "ref": "terminfinder@0.0.0|@angular/common@21.2.27",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/core@21.2.26",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
         "terminfinder@0.0.0|rxjs@7.8.2",
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@angular/compiler@21.2.26",
+      "ref": "terminfinder@0.0.0|@angular/compiler@21.2.27",
       "dependsOn": [
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@angular/core@21.2.26",
+      "ref": "terminfinder@0.0.0|@angular/core@21.2.27",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/compiler@21.2.26",
+        "terminfinder@0.0.0|@angular/compiler@21.2.27",
         "terminfinder@0.0.0|rxjs@7.8.2",
         "terminfinder@0.0.0|tslib@2.8.1",
         "terminfinder@0.0.0|zone.js@0.15.1"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@angular/forms@21.2.26",
+      "ref": "terminfinder@0.0.0|@angular/forms@21.2.27",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/common@21.2.26",
-        "terminfinder@0.0.0|@angular/core@21.2.26",
-        "terminfinder@0.0.0|@angular/platform-browser@21.2.26",
+        "terminfinder@0.0.0|@angular/common@21.2.27",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
+        "terminfinder@0.0.0|@angular/platform-browser@21.2.27",
         "terminfinder@0.0.0|@standard-schema/spec@1.1.0",
         "terminfinder@0.0.0|rxjs@7.8.2",
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@angular/localize@21.2.26",
+      "ref": "terminfinder@0.0.0|@angular/localize@21.2.27",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/compiler-cli@21.2.26",
-        "terminfinder@0.0.0|@angular/compiler@21.2.26",
+        "terminfinder@0.0.0|@angular/compiler-cli@21.2.27",
+        "terminfinder@0.0.0|@angular/compiler@21.2.27",
         "terminfinder@0.0.0|@babel/core@7.29.7",
         "terminfinder@0.0.0|@types/babel__core@7.20.5",
         "terminfinder@0.0.0|tinyglobby@0.2.15",
-        "terminfinder@0.0.0|yargs@18.0.0"
+        "terminfinder@0.0.0|yargs@18.2.0"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@angular/platform-browser-dynamic@21.2.26",
+      "ref": "terminfinder@0.0.0|@angular/platform-browser-dynamic@21.2.27",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/common@21.2.26",
-        "terminfinder@0.0.0|@angular/compiler@21.2.26",
-        "terminfinder@0.0.0|@angular/core@21.2.26",
-        "terminfinder@0.0.0|@angular/platform-browser@21.2.26",
+        "terminfinder@0.0.0|@angular/common@21.2.27",
+        "terminfinder@0.0.0|@angular/compiler@21.2.27",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
+        "terminfinder@0.0.0|@angular/platform-browser@21.2.27",
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@angular/platform-browser@21.2.26",
+      "ref": "terminfinder@0.0.0|@angular/platform-browser@21.2.27",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/animations@21.2.26",
-        "terminfinder@0.0.0|@angular/common@21.2.26",
-        "terminfinder@0.0.0|@angular/core@21.2.26",
+        "terminfinder@0.0.0|@angular/animations@21.2.27",
+        "terminfinder@0.0.0|@angular/common@21.2.27",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@angular/router@21.2.26",
+      "ref": "terminfinder@0.0.0|@angular/router@21.2.27",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/common@21.2.26",
-        "terminfinder@0.0.0|@angular/core@21.2.26",
-        "terminfinder@0.0.0|@angular/platform-browser@21.2.26",
+        "terminfinder@0.0.0|@angular/common@21.2.27",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
+        "terminfinder@0.0.0|@angular/platform-browser@21.2.27",
         "terminfinder@0.0.0|rxjs@7.8.2",
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
@@ -7294,10 +7229,10 @@
     {
       "ref": "terminfinder@0.0.0|@ng-bootstrap/ng-bootstrap@20.0.0",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/common@21.2.26",
-        "terminfinder@0.0.0|@angular/core@21.2.26",
-        "terminfinder@0.0.0|@angular/forms@21.2.26",
-        "terminfinder@0.0.0|@angular/localize@21.2.26",
+        "terminfinder@0.0.0|@angular/common@21.2.27",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
+        "terminfinder@0.0.0|@angular/forms@21.2.27",
+        "terminfinder@0.0.0|@angular/localize@21.2.27",
         "terminfinder@0.0.0|@popperjs/core@2.11.8",
         "terminfinder@0.0.0|rxjs@7.8.2",
         "terminfinder@0.0.0|tslib@2.8.1"
@@ -7306,8 +7241,8 @@
     {
       "ref": "terminfinder@0.0.0|@ngx-translate/core@18.1.0",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/common@21.2.26",
-        "terminfinder@0.0.0|@angular/core@21.2.26",
+        "terminfinder@0.0.0|@angular/common@21.2.27",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
         "terminfinder@0.0.0|rxjs@7.8.2",
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
@@ -7315,8 +7250,8 @@
     {
       "ref": "terminfinder@0.0.0|@ngx-translate/http-loader@18.1.0",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/common@21.2.26",
-        "terminfinder@0.0.0|@angular/core@21.2.26",
+        "terminfinder@0.0.0|@angular/common@21.2.27",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
         "terminfinder@0.0.0|@ngx-translate/core@18.1.0",
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
@@ -7345,8 +7280,8 @@
     {
       "ref": "terminfinder@0.0.0|ngx-clipboard@16.0.0",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/common@21.2.26",
-        "terminfinder@0.0.0|@angular/core@21.2.26",
+        "terminfinder@0.0.0|@angular/common@21.2.27",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
         "terminfinder@0.0.0|ngx-window-token@7.0.0",
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
@@ -7354,9 +7289,9 @@
     {
       "ref": "terminfinder@0.0.0|ngx-toastr@19.1.0",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/common@21.2.26",
-        "terminfinder@0.0.0|@angular/core@21.2.26",
-        "terminfinder@0.0.0|@angular/platform-browser@21.2.26",
+        "terminfinder@0.0.0|@angular/common@21.2.27",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
+        "terminfinder@0.0.0|@angular/platform-browser@21.2.27",
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
     },
@@ -7370,7 +7305,7 @@
       "ref": "terminfinder@0.0.0|zone.js@0.15.1"
     },
     {
-      "ref": "terminfinder@0.0.0|@angular-devkit/core@21.2.31",
+      "ref": "terminfinder@0.0.0|@angular-devkit/core@21.2.32",
       "dependsOn": [
         "terminfinder@0.0.0|ajv-formats@3.0.1",
         "terminfinder@0.0.0|ajv@8.18.0",
@@ -7388,9 +7323,9 @@
       "ref": "terminfinder@0.0.0|@standard-schema/spec@1.1.0"
     },
     {
-      "ref": "terminfinder@0.0.0|@angular/compiler-cli@21.2.26",
+      "ref": "terminfinder@0.0.0|@angular/compiler-cli@21.2.27",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/compiler@21.2.26",
+        "terminfinder@0.0.0|@angular/compiler@21.2.27",
         "terminfinder@0.0.0|@babel/core@7.29.7",
         "terminfinder@0.0.0|@jridgewell/sourcemap-codec@1.5.5",
         "terminfinder@0.0.0|chokidar@5.0.0",
@@ -7399,7 +7334,7 @@
         "terminfinder@0.0.0|semver@7.7.4",
         "terminfinder@0.0.0|tslib@2.8.1",
         "terminfinder@0.0.0|typescript@5.9.3",
-        "terminfinder@0.0.0|yargs@18.0.0"
+        "terminfinder@0.0.0|yargs@18.2.0"
       ]
     },
     {
@@ -7456,26 +7391,22 @@
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|yargs@18.0.0",
+      "ref": "terminfinder@0.0.0|yargs@18.2.0",
       "dependsOn": [
         "terminfinder@0.0.0|cliui@9.0.1",
         "terminfinder@0.0.0|escalade@3.2.0",
         "terminfinder@0.0.0|get-caller-file@2.0.5",
-        "terminfinder@0.0.0|yargs@18.0.0|string-width@7.2.0",
+        "terminfinder@0.0.0|yargs@18.2.0|string-width@8.3.0",
         "terminfinder@0.0.0|y18n@5.0.8",
         "terminfinder@0.0.0|yargs-parser@22.0.0"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|yargs@18.0.0|string-width@7.2.0",
+      "ref": "terminfinder@0.0.0|yargs@18.2.0|string-width@8.3.0",
       "dependsOn": [
-        "terminfinder@0.0.0|yargs@18.0.0|emoji-regex@10.6.0",
         "terminfinder@0.0.0|get-east-asian-width@1.6.0",
         "terminfinder@0.0.0|strip-ansi@7.2.0"
       ]
-    },
-    {
-      "ref": "terminfinder@0.0.0|yargs@18.0.0|emoji-regex@10.6.0"
     },
     {
       "ref": "terminfinder@0.0.0|@popperjs/core@2.11.8"
@@ -7486,8 +7417,8 @@
     {
       "ref": "terminfinder@0.0.0|ngx-window-token@7.0.0",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular/common@21.2.26",
-        "terminfinder@0.0.0|@angular/core@21.2.26",
+        "terminfinder@0.0.0|@angular/common@21.2.27",
+        "terminfinder@0.0.0|@angular/core@21.2.27",
         "terminfinder@0.0.0|tslib@2.8.1"
       ]
     },

@@ -19,6 +19,9 @@
       },
       "signLanguage": {
         "buttonLabel": "Sign language"
+      },
+      "userGuide": {
+        "buttonLabel": "User guide"
       }
     }
   },
@@ -47,11 +50,11 @@
     "changeDetails": "Change details of your poll",
     "addDetails": "Add further details to your poll!",
     "checkData": "Check your input!",
-    "participate": "Participate at poll",
+    "participate": "Participate in poll",
     "edit": "Edit poll",
     "editAlert": "Attention, you are editing a running poll.",
     "editSaveLastStep": "In step \"4\" you can save your changes.",
-    "answer": "Participate at poll of",
+    "answer": "Participate in poll of",
     "addParticipant": "Add participant",
     "deleteParticipant": "Remove participant",
     "editParticipant": "Edit participant",
@@ -239,7 +242,7 @@
     "satisfactionSurvey": "How satisfied is our service? Do you have any suggestions for making the service more enjoyable? We would be pleased if you would let us know your opinion with a few clicks. Your feedback will be collected by the development team at Dataport AöR.",
     "satisfactionSurveyButton": "Go to survey",
     "email": {
-      "send": "Send by e-mail",
+      "send": "Send by email",
       "addressing": "Dear recipients",
       "creation": "I have created an appointment survey to find a common date",
       "participate": "Select suitable date options at",
@@ -314,6 +317,118 @@
       "0": "A product of",
       "1": "and the",
       "sh": "State of Schleswig-Holstein"
+    }
+  },
+  "userGuide": {
+    "header": "User guide",
+    "intro": "This guide explains step by step how to create, respond to and manage a date poll with Terminfinder.",
+    "toc": "Contents",
+    "backToTheFuture": "Back",
+    "sections": {
+      "create": {
+        "header": "Create a poll",
+        "steps": {
+          "home": {
+            "header": "Start a poll",
+            "content": "On the start page, you can begin creating a poll. In the first step, enter a meaningful title for the poll.\nIn the second step, accept the terms of service and the privacy declaration. The <strong>Create poll</strong> button then turns colored and becomes active. Click it to continue creating the poll.\nClick the email icon to send a message to the body responsible for Terminfinder, for example with questions. You find the imprint and our declaration on accessibility at the bottom of the page."
+          },
+          "details": {
+            "header": "Enter poll data",
+            "content": "On the next pages, you can enter more information about the poll. This information is mandatory or optional.\nOnly the fields <strong>Title of poll</strong> and <strong>Your name</strong> are mandatory to get to the next step of date planning.\nOptionally, you can enter a location and a description for the poll. The location can be, for example, the venue or a link to a video conferencing system. In the description field, you can add more information about the date, for example an agenda or information about the groups of people involved.\nWhen everything is entered, click <strong>Next to date selection</strong> to select the dates in the next step."
+          },
+          "dates": {
+            "header": "Date selection",
+            "content": "On this page, you can add the date options for the poll. Several date configurations are available:\n1. Date options that contain only a date\n2. Date options that consist of a date, a start time and an end time\n3. Date options that can span several days\n4. Date options that can span several days and additionally have restricted times",
+            "blocks": {
+              "dateOnly": "<strong>Date only.</strong> If the dates to vote on need only a date and no specific time, fill in only the start date. You can leave the time empty.",
+              "times": "<strong>Date with start and end time.</strong> Click <strong>Add times</strong> to set a start and end time for the date in addition to the selected date.",
+              "multiDay": "<strong>Date over several days.</strong> You can also offer a date that spans several days. To do this, click <strong>End at other day</strong>. You have two options here that work like the date types above. You can create dates over several days without specific start and end times.",
+              "multiDayTimes": "Or you set specific start and end times for dates over several days.",
+              "multiple": "<strong>Enter several dates.</strong> To create more than one date, click <strong>Add another date</strong>. For each further date, you can use one of the formats explained above and combine the formats with each other. Use the red cross in the header of a date entry to remove it again. A poll can contain up to 100 date entries. You can read how to copy date entries quickly in the next section.\n\nYou can add an optional description to each date entry. Then click <strong>Next</strong>."
+            }
+          },
+          "copy": {
+            "header": "Copy dates",
+            "content": "If several date entries are similar, you do not have to enter everything again. The <strong>Copy values</strong> button with the copy options is only available on the <strong>last</strong> date entry. It serves as the template. The copy appears below as a new date entry:\n• <strong>Copy everything</strong>: The copy has the same date and the same time.\n• <strong>Date only</strong>: The copy has the same date, the time stays empty.\n• <strong>Shift time range</strong>: The new date entry starts when the previous one ends. 10:00–11:00 becomes 11:00–12:00. For this, the template needs a start and end time on the same day.\n• <strong>Next day, same time</strong>: The copy has the same time, but one day later.\nTerminfinder never copies the description of a date entry. You can only copy if the last date entry is fully and correctly completed and there are fewer than 100 date entries. With several clicks in a row, you can quickly create a series of dates, for example."
+          },
+          "settings": {
+            "header": "Set up a password",
+            "content": "In this step, you can set an optional password for the poll. To do so, select the checkbox for password protection and enter the password twice. If a password was set, everyone who wants to access the poll has to enter the password first.\nIf you do not want to set a password, click <strong>Next</strong> to go to the last step of creating the poll.\nThe password must meet the following requirements:\n• at least 8 characters\n• at least one number\n• at least one uppercase letter\n• at least one special character\nIf you have set a password and it meets the requirements, you can click the activated <strong>Next</strong> button.\n\n<strong>Important:</strong> Write down the password. You need it to respond to the poll and to edit it later."
+          },
+          "overview": {
+            "header": "Review your entries",
+            "content": "In the last step, you can review the data for the poll once more. The overview shows all data you created in the previous steps. Here you also see when the poll is deleted automatically. Below, all dates are listed side by side.\nIf you notice mistakes, click <strong>Revise</strong> to go back to the beginning of the creation process and make the changes you want.\nIf you are happy with your settings, click <strong>Start poll</strong> to start the poll."
+          },
+          "links": {
+            "header": "Use the poll links",
+            "content": "After you click <strong>Start poll</strong>, you get to the following view:\n• With the first link, the <strong>invite link</strong>, you invite participants to the poll.\n• With the second link, the <strong>admin link</strong>, you make changes to the poll later. Do not share it.\nTo save the links, click <strong>Copy invite link</strong> or <strong>Copy admin link</strong>. The respective link is copied to the clipboard automatically. Then you can send it to the participants or store it safely for editing the poll. You can also open each link directly or <strong>send it by email</strong>.\n\n<strong>Important:</strong> Both links are lost if you leave the page without saving them."
+          }
+        }
+      },
+      "participate": {
+        "header": "Answer polls",
+        "steps": {
+          "password": {
+            "header": "Enter the password",
+            "content": "If the poll is password protected, first enter the password you received. Then click <strong>Participate in poll</strong>."
+          },
+          "overview": {
+            "header": "View the poll",
+            "content": "If you open a poll with the invite link, a voting page appears. This overview shows the title of the poll as well as the location and the description. It also gives an overview of the date options and the number of people who accepted each date.\nThe overview is a table. Each column is a date, each row is a participating person with their answers. If a person has not answered for a date yet, it counts as <strong>unknown</strong>.\nTo take part in the poll yourself, click the icon with the person and the plus."
+          },
+          "answer": {
+            "header": "Vote",
+            "content": "After you click the icon, you can enter your name and select the status for each date. There are three options for voting on a date:\n• <strong>accepted</strong> (green check mark): You agree to the date.\n• <strong>questionable</strong> (yellow question mark): You are unsure whether to accept or decline.\n• <strong>declined</strong> (red cross): You decline the date.\nTo finish the poll, select the checkbox to agree to the terms of service and the privacy declaration, and click <strong>Send</strong>. Next to the button, a counter shows for how many dates you accepted.\nIf none of the date options fits, click <strong>I can't participate</strong> to decline all dates at once."
+          },
+          "change": {
+            "header": "Change your vote",
+            "content": "You can also adjust your vote later. To do so, click the blue pen and then change your vote as you like. In edit mode, you remove your participation with the trash icon.\n\n<strong>Note:</strong> There is no login. Everyone with the invite link can change or remove all entries."
+          },
+          "export": {
+            "header": "Download the results",
+            "content": "You can download the table with all votes as a CSV file and import it into Excel, for example. You can also download each date as an ICS file and import it into your calendar. The description of the calendar entry contains how the participants voted."
+          }
+        }
+      },
+      "manage": {
+        "header": "Edit a poll",
+        "steps": {
+          "dashboard": {
+            "header": "Open the management page",
+            "content": "If there are further dates or changes to existing dates, you can edit the poll with the admin link you received after creating it. If the poll is password protected, first enter the password and click <strong>Edit poll</strong>.\nOn the management page, you can either pause or change the poll. It also shows a summary of the poll, the invite link, the dates and the deletion date.\n\n<strong>Important:</strong> Everyone with the admin link can change and pause the poll. So share it only with people you want to allow this."
+          },
+          "edit": {
+            "header": "Change the poll",
+            "content": "Click <strong>Change poll</strong> to start the editing process again. In this step, you can change the poll as needed, that is details, dates and settings. In the settings, you can also change the password.\nIt is important that you go through all steps to the end to save the changed poll. To do so, click <strong>Change poll</strong> in the last step."
+          },
+          "dates": {
+            "header": "Change dates",
+            "content": "In the step <strong>Dates</strong>, you see all existing date entries and can change them. If someone has already voted on a date, you can no longer change this date entry. You can only remove it. Use the red cross in the header of a date entry to remove it. With <strong>Add another date</strong>, you add new date entries. <strong>Copy values</strong> is also available (see \"Copy dates\")."
+          },
+          "pause": {
+            "header": "Pause/continue a poll",
+            "content": "Date polls can be paused so that participants can no longer vote. Viewing the poll remains unrestricted. To do so, click <strong>Pause poll</strong>. With <strong>Continue poll</strong>, you end the pause at any time. Participants see a notice if a poll is paused."
+          }
+        }
+      },
+      "deletion": {
+        "header": "Delete a poll",
+        "steps": {
+          "auto": {
+            "header": "Automatic deletion",
+            "content": "Date polls cannot be deleted manually. The poll is deleted automatically one week after the last date has passed."
+          }
+        }
+      },
+      "general": {
+        "header": "More functions",
+        "steps": {
+          "navigation": {
+            "header": "Header",
+            "content": "In the header, you find:\n• <strong>Sign language</strong>: Information in sign language.\n• <strong>Plain language</strong>: Information in plain language.\n• <strong>User guide</strong>: this page.\n• The language selection <strong>Deutsch</strong> / <strong>English</strong>."
+          }
+        }
+      }
     }
   }
 }

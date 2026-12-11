@@ -1,0 +1,68 @@
+<div class="d-flex flex-column px-4">
+  <h1 data-cy="userGuideHeadline">{{ 'userGuide.header' | translate }}</h1>
+  <p>{{ 'userGuide.intro' | translate }}</p>
+
+  <nav aria-labelledby="user-guide-toc">
+    <h2 id="user-guide-toc">{{ 'userGuide.toc' | translate }}</h2>
+    <ol>
+      @for (section of sections; track section.id) {
+        <li>
+          <button type="button" class="btn btn-link p-0 text-start" (click)="scrollTo(section.id)">
+            {{ 'userGuide.sections.' + section.id + '.header' | translate }}
+          </button>
+          <ol class="toc-steps">
+            @for (step of section.steps; track step.id) {
+              <li>
+                <button type="button" class="btn btn-link p-0 text-start" (click)="scrollTo(section.id, step.id)">
+                  {{ 'userGuide.sections.' + section.id + '.steps.' + step.id + '.header' | translate }}
+                </button>
+              </li>
+            }
+          </ol>
+        </li>
+      }
+    </ol>
+  </nav>
+
+  @for (section of sections; track section.id) {
+    <section [attr.aria-labelledby]="'user-guide-' + section.id">
+      <h2 [id]="'user-guide-' + section.id" tabindex="-1">
+        {{ 'userGuide.sections.' + section.id + '.header' | translate }}
+      </h2>
+      @for (step of section.steps; track step.id) {
+        @let key = 'userGuide.sections.' + section.id + '.steps.' + step.id;
+        <h3 [id]="'user-guide-' + section.id + '-' + step.id" tabindex="-1">{{ key + '.header' | translate }}</h3>
+        <p class="multiline" [innerHTML]="key + '.content' | translate"></p>
+        @if (step.image && !missingImages().has(step.image)) {
+          <figure class="d-flex justify-content-center">
+            <img [src]="'assets/user-guide/' + step.image" alt="" loading="lazy" (error)="onImageError(step.image)" />
+          </figure>
+        }
+        @for (block of step.blocks; track block.id) {
+          <p class="multiline" [innerHTML]="key + '.blocks.' + block.id | translate"></p>
+          @if (!missingImages().has(block.image)) {
+            <figure class="d-flex justify-content-center">
+              <img
+                [src]="'assets/user-guide/' + block.image"
+                alt=""
+                loading="lazy"
+                (error)="onImageError(block.image)"
+              />
+            </figure>
+          }
+        }
+      }
+    </section>
+  }
+
+  <a
+    class="back-link btn btn-secondary btn-with-image w-100 d-flex justify-content-between mt-4"
+    href="#"
+    data-cy="backBtn"
+    (click)="location.back()"
+  >
+    <img aria-hidden="true" alt="" ngSrc="../../assets/back.svg" class="back-btn" width="32" height="32" />
+    {{ 'userGuide.backToTheFuture' | translate }}
+    <div class="hidden"></div>
+  </a>
+</div>

@@ -1,0 +1,54 @@
+.multiline {
+  white-space: pre-line;
+}
+
+img.back-btn {
+  width: 1rem;
+}
+
+a.back-link {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+}
+
+h1,
+h2 {
+  margin-top: 2rem;
+}
+
+h3 {
+  margin-top: 1rem;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+nav ol {
+  list-style: none;
+  counter-reset: section;
+  padding-left: 0;
+}
+
+nav > ol > li {
+  counter-increment: section;
+
+  > button::before {
+    content: counter(section) ". ";
+  }
+}
+
+nav ol.toc-steps {
+  counter-reset: step;
+  padding-left: 1.5rem;
+}
+
+nav ol.toc-steps > li {
+  counter-increment: step;
+
+  > button::before {
+    content: counter(section) "." counter(step) " ";
+  }
+}

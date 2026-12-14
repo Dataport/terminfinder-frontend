@@ -13,6 +13,8 @@ src/index.html
 #download from cypress
 cypress/downloads
 cypress/screenshots
+cypress/snapshots/actual
+cypress/snapshots/diff
 
 # dependencies
 /node_modules

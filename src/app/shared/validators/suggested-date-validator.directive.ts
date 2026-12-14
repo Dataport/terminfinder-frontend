@@ -95,8 +95,8 @@ export function suggestedDateValidator(
   ]
 })
 export class SuggestedDateValidatorDirective implements Validator {
-  private localeId = inject(LOCALE_ID);
-  private dateTimeGenerator = inject(DateTimeGeneratorService);
+  private readonly localeId = inject(LOCALE_ID);
+  private readonly dateTimeGenerator = inject(DateTimeGeneratorService);
 
   validate(control: AbstractControl): { [key: string]: any } | null {
     return suggestedDateValidator(this.localeId, this.dateTimeGenerator)(control);

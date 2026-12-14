@@ -32,10 +32,10 @@ import { MessageBoxComponent } from '../shared/components/message-box/message-bo
   ]
 })
 export class HomeComponent implements OnInit {
-  private dataRepoService = inject(DataRepositoryService);
-  private appStateService = inject(AppStateService);
-  private logger = inject(Logger);
-  private router = inject(Router);
+  private readonly dataRepoService = inject(DataRepositoryService);
+  private readonly appStateService = inject(AppStateService);
+  private readonly logger = inject(Logger);
+  private readonly router = inject(Router);
   translate = inject(TranslateService);
 
   localUserNotifications: Array<UserNotification> = [];

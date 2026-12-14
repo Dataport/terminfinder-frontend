@@ -23,10 +23,10 @@ import { TranslatePipe } from '@ngx-translate/core';
   ]
 })
 export class PasswordComponent implements OnInit {
-  private appStateService = inject(AppStateService);
-  private router = inject(Router);
-  private route = inject(ActivatedRoute);
-  private routeTitle = inject(RouteTitleService);
+  private readonly appStateService = inject(AppStateService);
+  private readonly router = inject(Router);
+  private readonly route = inject(ActivatedRoute);
+  private readonly routeTitle = inject(RouteTitleService);
 
   passwordForm: UntypedFormGroup;
   model: Appointment;

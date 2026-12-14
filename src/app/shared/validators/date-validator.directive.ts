@@ -36,7 +36,7 @@ export function dateValidator(localeId: string): ValidatorFn {
   ]
 })
 export class DateValidatorDirective implements Validator {
-  private localeId = inject(LOCALE_ID);
+  private readonly localeId = inject(LOCALE_ID);
 
   validator: Function;
 

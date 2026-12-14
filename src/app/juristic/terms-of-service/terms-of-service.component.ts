@@ -13,9 +13,9 @@ import { TranslatePipe } from '@ngx-translate/core';
   imports: [TranslatePipe]
 })
 export class TermsOfServiceComponent implements OnInit {
-  private location = inject(Location);
-  private routeTitle = inject(RouteTitleService);
-  private stringTransformService = inject(StringTransformService);
+  private readonly location = inject(Location);
+  private readonly routeTitle = inject(RouteTitleService);
+  private readonly stringTransformService = inject(StringTransformService);
 
   readonly termsOfService: SafeHtml = this.stringTransformService.decodeAndSanitize(environment.termsOfService);
 

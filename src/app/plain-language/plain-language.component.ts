@@ -46,7 +46,7 @@ import { RouteTitleService } from '../shared/services/route-title.service';
   styleUrl: './plain-language.component.scss'
 })
 export class PlainLanguageComponent implements OnInit {
-  private routeTitle = inject(RouteTitleService);
+  private readonly routeTitle = inject(RouteTitleService);
 
   protected readonly location = inject(Location);
 

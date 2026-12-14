@@ -197,24 +197,44 @@
       }
     ]
   },
-  "putParticipant_1": {
-    "name": "Test",
-    "participantId": "participant-1",
-    "votings": [
-      {
-        "suggestedDateId": "suggestedDateId-0",
-        "status": "questionable",
-        "votingId": "voting-0",
-        "participantId": "participant-1"
-      },
-      {
-        "suggestedDateId": "suggestedDateId-1",
-        "status": "accepted",
-        "votingId": "voting-1",
-        "participantId": "participant-1"
-      }
-    ]
-  },
+  "putParticipant_1": [
+    {
+      "participantId": "participant-0",
+      "name": "Test",
+      "votings": [
+        {
+          "suggestedDateId": "suggestedDateId-0",
+          "status": "questionable",
+          "votingId": "voting-0",
+          "participantId": "participant-0"
+        },
+        {
+          "suggestedDateId": "suggestedDateId-1",
+          "status": "accepted",
+          "votingId": "voting-1",
+          "participantId": "participant-0"
+        }
+      ]
+    },
+    {
+      "participantId": "participant-1",
+      "name": "Testerin",
+      "votings": [
+        {
+          "suggestedDateId": "suggestedDateId-0",
+          "status": "declined",
+          "votingId": "voting-2",
+          "participantId": "participant-1"
+        },
+        {
+          "suggestedDateId": "suggestedDateId-1",
+          "status": "accepted",
+          "votingId": "voting-3",
+          "participantId": "participant-1"
+        }
+      ]
+    }
+  ],
   "getAppointment_1_user": {
     "appointmentId": "appointmentId",
     "adminId": null,

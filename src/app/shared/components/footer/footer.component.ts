@@ -16,7 +16,7 @@ import { TranslatePipe } from '@ngx-translate/core';
   ]
 })
 export class FooterComponent {
-  private stringTransformService = inject(StringTransformService);
+  private readonly stringTransformService = inject(StringTransformService);
 
   readonly email = this.stringTransformService.decodeAndSanitize(environment.email);
   showReference = environment.showReference;

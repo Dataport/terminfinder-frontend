@@ -22,11 +22,11 @@ import { TranslateService } from '@ngx-translate/core';
   providedIn: 'root'
 })
 export class ApiDataService {
-  private http = inject(HttpClient);
-  private appState = inject(AppStateService);
-  private logger = inject(Logger);
-  private localeId = inject(LOCALE_ID);
-  private translate = inject(TranslateService);
+  private readonly http = inject(HttpClient);
+  private readonly appState = inject(AppStateService);
+  private readonly logger = inject(Logger);
+  private readonly localeId = inject(LOCALE_ID);
+  private readonly translate = inject(TranslateService);
 
   private readonly apiMediaType: string;
   private readonly apiBaseUrl: string;

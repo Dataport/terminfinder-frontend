@@ -16,7 +16,7 @@ import { TranslatePipe } from '@ngx-translate/core';
   ]
 })
 export class AppointmentSummaryComponent implements OnInit, AfterViewInit {
-  private linkGeneratorService = inject(LinkGeneratorService);
+  private readonly linkGeneratorService = inject(LinkGeneratorService);
 
   moreButtonRequired = true;
   absoluteAppointmentUrl: string = '';

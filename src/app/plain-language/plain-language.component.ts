@@ -35,7 +35,7 @@ import { RouteTitleService } from '../shared/services/route-title.service';
       <a
         class="back-link btn btn-secondary btn-with-image w-100 d-flex justify-content-between"
         href="#"
-        (click)="location.back()"
+        (click)="$event.preventDefault(); location.back()"
       >
         <img aria-hidden="true" alt="" ngSrc="../../assets/back.svg" class="back-btn" width="32" height="32" />
         {{ 'accessibility.plainLanguage.backToTheFuture' | translate }}

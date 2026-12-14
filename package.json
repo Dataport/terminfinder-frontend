@@ -30,7 +30,8 @@
     "cy-open-local": "npx cypress open --expose customerId=11111111-1111-1111-1111-111111111111",
     "visual:build": "node --env-file=.env/.build.env --env-file=.env/.visual.env prebuild.js && ng build --configuration production",
     "visual:base": "npx cypress run --config-file cypress.visual.config.ts --expose visualRegressionType=base",
-    "visual:test": "npx cypress run --config-file cypress.visual.config.ts"
+    "visual:test": "npx cypress run --config-file cypress.visual.config.ts",
+    "user-guide:screenshots": "npx cypress run --config-file cypress.user-guide.config.ts"
   },
   "private": true,
   "engines": {

@@ -1,0 +1,99 @@
+.multiline {
+  white-space: pre-line;
+}
+
+img.back-btn {
+  width: 1rem;
+}
+
+a.back-link {
+  width: fit-content;
+  display: flex;
+  align-items: center;
+}
+
+h1,
+h2 {
+  margin-top: 2rem;
+}
+
+h3 {
+  margin-top: 1rem;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+}
+
+// Fixed colors (not themeable) so the frame keeps >= 7:1 contrast
+.browser-frame {
+  max-width: 100%;
+  overflow: hidden;
+  border: 1px solid #3c4043;
+  border-radius: 0.5rem;
+  background-color: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+
+  img {
+    display: block;
+  }
+}
+
+.browser-frame-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background-color: #3c4043;
+}
+
+.browser-frame-dots {
+  display: flex;
+  gap: 0.35rem;
+
+  span {
+    width: 0.7rem;
+    height: 0.7rem;
+    border-radius: 50%;
+
+    &:nth-child(1) {
+      background-color: #ff5f57;
+    }
+
+    &:nth-child(2) {
+      background-color: #febc2e;
+    }
+
+    &:nth-child(3) {
+      background-color: #28c840;
+    }
+  }
+}
+
+nav ol {
+  list-style: none;
+  counter-reset: section;
+  padding-left: 0;
+}
+
+nav > ol > li {
+  counter-increment: section;
+
+  > button::before {
+    content: counter(section) ". ";
+  }
+}
+
+nav ol.toc-steps {
+  counter-reset: step;
+  padding-left: 1.5rem;
+}
+
+nav ol.toc-steps > li {
+  counter-increment: step;
+
+  > button::before {
+    content: counter(section) "." counter(step) " ";
+  }
+}

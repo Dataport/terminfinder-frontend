@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:e217ef98-8ece-4740-8b52-e10d15b28d3e",
+  "serialNumber": "urn:uuid:0a0b393c-fe76-4fd2-8d57-6d41f87ff1af",
   "metadata": {
-    "timestamp": "2026-12-10T11:17:28.557Z",
+    "timestamp": "2026-12-14T10:45:50.064Z",
     "tools": {
       "components": [
         {
@@ -1246,8 +1246,8 @@
     {
       "type": "library",
       "name": "dompurify",
-      "version": "3.5.0",
-      "bom-ref": "terminfinder@0.0.0|dompurify@3.5.0",
+      "version": "3.5.1",
+      "bom-ref": "terminfinder@0.0.0|dompurify@3.5.1",
       "author": "Dr.-Ing. Mario Heiderich, Cure53",
       "description": "DOMPurify is a DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. It runs as JavaScript and works in all modern browsers, as well as in Node.js (via jsdom). DOMPurify is written by security people who have vast background in web attacks and XSS. Fear not.",
       "licenses": [
@@ -1256,7 +1256,7 @@
           "acknowledgement": "declared"
         }
       ],
-      "purl": "pkg:npm/dompurify@3.5.0",
+      "purl": "pkg:npm/dompurify@3.5.1",
       "externalReferences": [
         {
           "url": "git://github.com/cure53/DOMPurify.git",
@@ -1274,12 +1274,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/dompurify/-/dompurify-3.5.0.tgz",
+          "url": "https://registry.npmjs.org/dompurify/-/dompurify-3.5.1.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "2d80b466413c3f5578d89b11613c0c7667bfd844fc4a939ce4003678e1633ff21a76f45dd9fc224f84d5cf9be47f2d17531d76692d946919139df54f34ebfdbf"
+              "content": "f5f45333440985a483cd1db2e189b9f405b7277c2f348b10ac54260e2942b04c4403f0da92cdade545e1ef9b44dfc3c1eeff12dbfdfe24fd544fcf59a3d62f12"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -7131,7 +7131,7 @@
         "terminfinder@0.0.0|bootstrap@5.3.9",
         "terminfinder@0.0.0|calendar-link@2.12.0",
         "terminfinder@0.0.0|dayjs@1.11.21",
-        "terminfinder@0.0.0|dompurify@3.5.0",
+        "terminfinder@0.0.0|dompurify@3.5.1",
         "terminfinder@0.0.0|ngx-clipboard@16.0.0",
         "terminfinder@0.0.0|ngx-toastr@19.1.0",
         "terminfinder@0.0.0|rxjs@7.8.2",
@@ -7272,7 +7272,7 @@
       "ref": "terminfinder@0.0.0|dayjs@1.11.21"
     },
     {
-      "ref": "terminfinder@0.0.0|dompurify@3.5.0",
+      "ref": "terminfinder@0.0.0|dompurify@3.5.1",
       "dependsOn": [
         "terminfinder@0.0.0|@types/trusted-types@2.0.7"
       ]

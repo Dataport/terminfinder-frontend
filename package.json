@@ -82,7 +82,7 @@
     "cypress": "16.5.0",
     "cypress-visual-regression": "6.0.1",
     "eslint": "9.39.4",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-import": "2.32.0",
     "eslint-plugin-jest": "29.17.2",
     "eslint-plugin-jsdoc": "65.7.3",

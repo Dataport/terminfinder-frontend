@@ -3,9 +3,9 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:0a0b393c-fe76-4fd2-8d57-6d41f87ff1af",
+  "serialNumber": "urn:uuid:4b4eb41e-fc59-4c26-b5b4-5ea296b3e2f6",
   "metadata": {
-    "timestamp": "2026-12-14T10:45:50.064Z",
+    "timestamp": "2026-12-17T06:46:49.922Z",
     "tools": {
       "components": [
         {
@@ -2021,8 +2021,8 @@
         {
           "type": "library",
           "name": "semver",
-          "version": "6.3.1",
-          "bom-ref": "terminfinder@0.0.0|@babel/core@7.29.7|semver@6.3.1",
+          "version": "6.3.2",
+          "bom-ref": "terminfinder@0.0.0|@babel/core@7.29.7|semver@6.3.2",
           "author": "GitHub Inc.",
           "description": "The semantic version parser used by npm.",
           "licenses": [
@@ -2033,7 +2033,7 @@
               }
             }
           ],
-          "purl": "pkg:npm/semver@6.3.1",
+          "purl": "pkg:npm/semver@6.3.2",
           "externalReferences": [
             {
               "url": "git+https://github.com/npm/node-semver.git",
@@ -2051,12 +2051,12 @@
               "comment": "as detected from PackageJson property \"bugs.url\""
             },
             {
-              "url": "https://registry.npmjs.org/semver/-/semver-6.3.1.tgz",
+              "url": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
               "type": "distribution",
               "hashes": [
                 {
                   "alg": "SHA-512",
-                  "content": "051ed5bc30951cefaadb10445ac9314ba0c9135a919dbec3c7352ba206fbd425a849f89c07162c88019df8a9749a6abf329ac6f7202b464cab4314cee978cccc"
+                  "content": "198ac2003c29bbac95e4e02f721910dbb679c3033158010c83934d5a3c8787fe436e8145a9b75bbd8348bd9a2e429c57c9e30fa133a1d2f74f60a95fd19b3075"
                 }
               ],
               "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -3429,8 +3429,8 @@
         {
           "type": "library",
           "name": "semver",
-          "version": "6.3.1",
-          "bom-ref": "terminfinder@0.0.0|@babel/helper-compilation-targets@7.29.7|semver@6.3.1",
+          "version": "6.3.2",
+          "bom-ref": "terminfinder@0.0.0|@babel/helper-compilation-targets@7.29.7|semver@6.3.2",
           "author": "GitHub Inc.",
           "description": "The semantic version parser used by npm.",
           "licenses": [
@@ -3441,7 +3441,7 @@
               }
             }
           ],
-          "purl": "pkg:npm/semver@6.3.1",
+          "purl": "pkg:npm/semver@6.3.2",
           "externalReferences": [
             {
               "url": "git+https://github.com/npm/node-semver.git",
@@ -3459,12 +3459,12 @@
               "comment": "as detected from PackageJson property \"bugs.url\""
             },
             {
-              "url": "https://registry.npmjs.org/semver/-/semver-6.3.1.tgz",
+              "url": "https://registry.npmjs.org/semver/-/semver-6.3.2.tgz",
               "type": "distribution",
               "hashes": [
                 {
                   "alg": "SHA-512",
-                  "content": "051ed5bc30951cefaadb10445ac9314ba0c9135a919dbec3c7352ba206fbd425a849f89c07162c88019df8a9749a6abf329ac6f7202b464cab4314cee978cccc"
+                  "content": "198ac2003c29bbac95e4e02f721910dbb679c3033158010c83934d5a3c8787fe436e8145a9b75bbd8348bd9a2e429c57c9e30fa133a1d2f74f60a95fd19b3075"
                 }
               ],
               "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -7354,7 +7354,7 @@
         "terminfinder@0.0.0|debug@4.4.3",
         "terminfinder@0.0.0|gensync@1.0.0-beta.2",
         "terminfinder@0.0.0|json5@2.2.3",
-        "terminfinder@0.0.0|@babel/core@7.29.7|semver@6.3.1"
+        "terminfinder@0.0.0|@babel/core@7.29.7|semver@6.3.2"
       ]
     },
     {
@@ -7371,7 +7371,7 @@
       "ref": "terminfinder@0.0.0|@babel/core@7.29.7|convert-source-map@2.0.0"
     },
     {
-      "ref": "terminfinder@0.0.0|@babel/core@7.29.7|semver@6.3.1"
+      "ref": "terminfinder@0.0.0|@babel/core@7.29.7|semver@6.3.2"
     },
     {
       "ref": "terminfinder@0.0.0|@types/babel__core@7.20.5",
@@ -7482,11 +7482,11 @@
         "terminfinder@0.0.0|@babel/helper-validator-option@7.29.7",
         "terminfinder@0.0.0|browserslist@4.28.8",
         "terminfinder@0.0.0|lru-cache@5.1.1",
-        "terminfinder@0.0.0|@babel/helper-compilation-targets@7.29.7|semver@6.3.1"
+        "terminfinder@0.0.0|@babel/helper-compilation-targets@7.29.7|semver@6.3.2"
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@babel/helper-compilation-targets@7.29.7|semver@6.3.1"
+      "ref": "terminfinder@0.0.0|@babel/helper-compilation-targets@7.29.7|semver@6.3.2"
     },
     {
       "ref": "terminfinder@0.0.0|@babel/helper-module-transforms@7.29.7",

@@ -3,15 +3,15 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:0a0b393c-fe76-4fd2-8d57-6d41f87ff1af",
+  "serialNumber": "urn:uuid:8993fab8-6745-49f6-877e-14499b807b69",
   "metadata": {
-    "timestamp": "2026-12-14T10:45:50.064Z",
+    "timestamp": "2026-12-18T00:09:46.259Z",
     "tools": {
       "components": [
         {
           "type": "application",
           "name": "npm",
-          "version": "11.20.0"
+          "version": "11.21.3"
         },
         {
           "type": "application",
@@ -146,8 +146,8 @@
       "type": "library",
       "name": "architect",
       "group": "@angular-devkit",
-      "version": "0.2102.32",
-      "bom-ref": "terminfinder@0.0.0|@angular-devkit/architect@0.2102.32",
+      "version": "0.2102.33",
+      "bom-ref": "terminfinder@0.0.0|@angular-devkit/architect@0.2102.33",
       "author": "Angular Authors",
       "description": "Angular Build Facade",
       "licenses": [
@@ -158,7 +158,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular-devkit/architect@0.2102.32",
+      "purl": "pkg:npm/%40angular-devkit/architect@0.2102.33",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular-cli.git",
@@ -176,12 +176,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular-devkit/architect/-/architect-0.2102.32.tgz",
+          "url": "https://registry.npmjs.org/@angular-devkit/architect/-/architect-0.2102.33.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "1e709374ed459b5f3c1fbcf3abc9057e30b0777dd8a2033766727077ec8961a69d463e6620f53ca9fe5dceefa78416ae77899335930de4681b5eed1be4960bf4"
+              "content": "bf3bae25ba541e3cfcd252ee3a4542c5d3ea60ce1153927a0c93993f4794a698de12f16a16dbd7c3d5b7852980a1c1e6e82567f7998c34882ed4d300ac11603e"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1566,8 +1566,8 @@
       "type": "library",
       "name": "core",
       "group": "@angular-devkit",
-      "version": "21.2.32",
-      "bom-ref": "terminfinder@0.0.0|@angular-devkit/core@21.2.32",
+      "version": "21.2.33",
+      "bom-ref": "terminfinder@0.0.0|@angular-devkit/core@21.2.33",
       "author": "Angular Authors",
       "description": "Angular DevKit - Core Utility Library",
       "licenses": [
@@ -1578,7 +1578,7 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40angular-devkit/core@21.2.32",
+      "purl": "pkg:npm/%40angular-devkit/core@21.2.33",
       "externalReferences": [
         {
           "url": "git+https://github.com/angular/angular-cli.git",
@@ -1596,12 +1596,12 @@
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "https://registry.npmjs.org/@angular-devkit/core/-/core-21.2.32.tgz",
+          "url": "https://registry.npmjs.org/@angular-devkit/core/-/core-21.2.33.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "a9c034a917a6ec6f226781fb4f6a508b35a9d04db42333fddec8bb24f97e1645431e0598f9d47ba3c43a05b4c370ef0eca3a2f1742c0247b6306953aa17af1f8"
+              "content": "721ddb087f18109e9f1c136c641646c20be8a5e94db501ee3e39ea82d53ef79512bb150ff7ede55718a183b9bafafe0147c3f4aa654ecca01cf1d8dfb73d75f8"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -7115,7 +7115,7 @@
     {
       "ref": "terminfinder@0.0.0",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular-devkit/architect@0.2102.32",
+        "terminfinder@0.0.0|@angular-devkit/architect@0.2102.33",
         "terminfinder@0.0.0|@angular/animations@21.2.27",
         "terminfinder@0.0.0|@angular/common@21.2.27",
         "terminfinder@0.0.0|@angular/compiler@21.2.27",
@@ -7139,9 +7139,9 @@
       ]
     },
     {
-      "ref": "terminfinder@0.0.0|@angular-devkit/architect@0.2102.32",
+      "ref": "terminfinder@0.0.0|@angular-devkit/architect@0.2102.33",
       "dependsOn": [
-        "terminfinder@0.0.0|@angular-devkit/core@21.2.32",
+        "terminfinder@0.0.0|@angular-devkit/core@21.2.33",
         "terminfinder@0.0.0|rxjs@7.8.2"
       ]
     },
@@ -7305,7 +7305,7 @@
       "ref": "terminfinder@0.0.0|zone.js@0.15.1"
     },
     {
-      "ref": "terminfinder@0.0.0|@angular-devkit/core@21.2.32",
+      "ref": "terminfinder@0.0.0|@angular-devkit/core@21.2.33",
       "dependsOn": [
         "terminfinder@0.0.0|ajv-formats@3.0.1",
         "terminfinder@0.0.0|ajv@8.18.0",

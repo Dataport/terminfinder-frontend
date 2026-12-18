@@ -38,7 +38,7 @@
     "node": "24.x || 26.x"
   },
   "dependencies": {
-    "@angular-devkit/architect": "0.2102.32",
+    "@angular-devkit/architect": "0.2102.33",
     "@angular/animations": "21.2.27",
     "@angular/common": "21.2.27",
     "@angular/compiler": "21.2.27",
@@ -61,13 +61,13 @@
     "zone.js": "0.15.1"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "21.2.32",
+    "@angular-devkit/build-angular": "21.2.33",
     "@angular-eslint/builder": "21.4.0",
     "@angular-eslint/eslint-plugin": "21.4.0",
     "@angular-eslint/eslint-plugin-template": "21.4.0",
     "@angular-eslint/schematics": "21.4.0",
     "@angular-eslint/template-parser": "21.4.0",
-    "@angular/cli": "21.2.32",
+    "@angular/cli": "21.2.33",
     "@angular/compiler-cli": "21.2.27",
     "@angular/language-service": "21.2.27",
     "@cyclonedx/cyclonedx-npm": "7.0.1",

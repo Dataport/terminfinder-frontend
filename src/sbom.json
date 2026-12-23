@@ -3,15 +3,15 @@
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
   "version": 1,
-  "serialNumber": "urn:uuid:0a0b393c-fe76-4fd2-8d57-6d41f87ff1af",
+  "serialNumber": "urn:uuid:60b0f418-c48d-4602-b003-91373ad4e152",
   "metadata": {
-    "timestamp": "2026-12-14T10:45:50.064Z",
+    "timestamp": "2026-12-23T11:44:10.813Z",
     "tools": {
       "components": [
         {
           "type": "application",
           "name": "npm",
-          "version": "11.20.0"
+          "version": "11.21.3"
         },
         {
           "type": "application",
